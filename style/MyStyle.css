@@ -28,6 +28,8 @@
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
   padding: 4px;
   min-width: 320px;
+  padding-left: 20px;
+  padding-right: 20px;
   }
 .accSectionHeader{
   color: red;
@@ -372,6 +374,7 @@ color: black;
     transform: translateX(-50%);
     opacity: 0;
     animation: dropInLogo 1s ease-out 1s forwards, bounce 1s infinite 2s;
+    cursor: pointer;
   }
 
   @keyframes dropInLogo {
@@ -756,4 +759,111 @@ button.spectrum-Button.clear-conversation-btn .spectrum-Button-label {
   border-radius: 50%;
   object-fit: cover;
    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Apache Royale index tile launcher */
+.indexMain {
+    width: 100%;
+    height: 100%;
+    padding: 24px 30px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.indexTileGroup {
+    width: 100%;
+}
+
+.indexSectionTitle {
+    width: 100%;
+    padding: 0 0 9px 0;
+    margin-bottom: 2px;
+    border-bottom: 1px solid #d9dde3;
+    color: #252a31;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.indexTileLayout {
+    width: 100%;
+}
+
+.indexTile {
+    width: 225px;
+    height: 112px;
+    padding: 16px;
+    margin: 0;
+    border: 1px solid #d4d8de;
+    border-radius: 7px;
+    background: #ffffff;
+    box-shadow: 0 1px 2px rgba(0,0,0,.05);
+    transition: box-shadow .15s ease, border-color .15s ease, transform .15s ease;
+}
+
+.indexTile:hover {
+    border-color: #aeb8c4;
+    box-shadow: 0 3px 10px rgba(0,0,0,.10);
+    transform: translateY(-1px);
+}
+
+.indexTileIcon {
+    width: 58px;
+    height: 58px;
+    min-width: 58px;
+    border: 1px solid #e1e5ea;
+    border-radius: 7px;
+    background: #ffffff;
+    align-items: center;
+    justify-content: center;
+}
+/* Animate the icon when its tile is hovered */
+.indexTile:hover .indexTileIcon {
+    animation: randomIconColor 0.8s infinite alternate;
+}
+
+/* Change icon colour while hovering over the tile */
+.indexTile:hover .indexTileIcon,
+.indexTile:hover .indexTileIcon * {
+    color: var(--hover-icon-color, orange) !important;
+}
+
+.indexTileTitle {
+    color: #242a31;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.indexTile,
+.indexTile *,
+.indexTile *::before,
+.indexTile *::after {
+    cursor: pointer !important;
+}
+
+@media only screen and (max-width: 700px) {
+    .indexMain {
+        padding: 16px 12px;
+    }
+    .indexTile {
+        width: 100%;
+        max-width: 225px;
+    }
 }
