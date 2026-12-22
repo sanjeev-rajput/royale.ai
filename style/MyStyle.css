@@ -763,26 +763,11 @@ button.spectrum-Button.clear-conversation-btn .spectrum-Button-label {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* Apache Royale index tile launcher */
 .indexMain {
     width: 100%;
     height: 100%;
-    padding: 24px 30px;
+    padding: 0px 0px 30px 0px;
     box-sizing: border-box;
     overflow-y: auto;
 }
@@ -866,4 +851,360 @@ button.spectrum-Button.clear-conversation-btn .spectrum-Button-label {
         width: 100%;
         max-width: 225px;
     }
+}
+
+/* Mastery Quest shares Adaptive Learning's NCERT selection-link visual language. */
+.mastery-quest-heading {
+  width: 100%;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+  padding: 0.35rem 0.5rem 0.75rem;
+}
+.mastery-quest-selection,
+.mastery-quest-progress,
+.mastery-quest-question,
+.mastery-quest-summary,
+.mastery-quest-correct,
+.mastery-quest-incorrect { padding: 0.9rem; margin: 0.5rem 0; border-radius: 0.65rem; }
+.mastery-quest-progress { background: rgba(100, 116, 139, 0.10); }
+.mastery-quest-correct { background: rgba(22, 163, 74, 0.10); }
+.mastery-quest-incorrect { background: rgba(220, 38, 38, 0.08); }
+.mastery-quest-question { border: 1px solid rgba(100, 116, 139, 0.30); }
+.mastery-quest-message { display: block; margin: 0.4rem 0; line-height: 1.5; }
+.mastery-quest-summary { border: 1px solid rgba(100, 116, 139, 0.35); }
+/* Keep Royale Button components; style them like Adaptive Learning's clickable labels. */
+.mastery-quest-choice,
+.mastery-quest-submit {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 0.3rem 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #d97706;
+  box-shadow: none;
+  padding: 0.45rem 0.25rem;
+}
+.mastery-quest-choice:hover { color: #c46a16; background: rgba(217,119,6,0.07); }
+.mastery-quest-mode-row { display: flex; gap: 1rem; flex-wrap: wrap; margin: 0.6rem 0; }
+.mastery-quest-mode { cursor: pointer; color: #d97706; padding: 0.35rem 0.55rem; }
+.mastery-quest-mode.selected { color: #111827; font-weight: 700; border-bottom: 2px solid #d97706; }
+.mastery-quest-option { display: block; width: 100%; padding: 0.65rem 0.5rem; margin: 0.2rem 0; border-radius: 0.35rem; }
+.mastery-quest-option:hover { background: rgba(100,116,139,0.08); }
+.mastery-quest-submit { text-align: center; border: 1px solid #d97706; border-radius: 0.35rem; font-weight: 700; margin-top: 0.8rem; }
+.mastery-quest-timer { margin: 0.8rem 0; font-weight: 700; text-align: center; }
+
+button.spectrum-Button.mastery-quest-choice,
+.spectrum-Button.mastery-quest-choice {
+    display: inline-block !important;
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 4px !important;
+    padding: 10px 14px !important;
+    color: #263445 !important;
+    background-color: #eef2f6 !important;
+    border: 1px solid #d5dde7 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    vertical-align: middle;
+}
+
+button.spectrum-Button.mastery-quest-choice .spectrum-Button-label,
+.spectrum-Button.mastery-quest-choice .spectrum-Button-label {
+    color: #263445 !important;
+    text-decoration: none !important;
+}
+
+button.spectrum-Button.mastery-quest-choice:hover,
+.spectrum-Button.mastery-quest-choice:hover {
+    color: #263445 !important;
+    background-color: rgb(209, 155, 89) !important;
+    border-color: rgb(180, 125, 62) !important;
+    cursor: pointer;
+}
+
+button.spectrum-Button.mastery-quest-choice:active,
+.spectrum-Button.mastery-quest-choice:active {
+    background-color: #c58b4d !important;
+    border-color: #a96f35 !important;
+    color: #202020 !important;
+}
+
+button.spectrum-Button.mastery-quest-choice:focus,
+.spectrum-Button.mastery-quest-choice:focus {
+    outline: 2px solid #8aa9c8 !important;
+    outline-offset: 2px !important;
+}
+
+/* Mastery Quest lifecycle controls: append to src/style/MyStyle.css. */
+.mastery-quest-mode {
+    display: block;
+    cursor: pointer;
+    padding: 9px 12px;
+    margin: 4px 0;
+    color: #263445;
+    background: #eef2f6;
+    border: 1px solid #d5dde7;
+    border-radius: 0;
+}
+.mastery-quest-mode.selected {
+    color: #202020;
+    background: #f4dfc4;
+    border-color: #b47d3e;
+    font-weight: 700;
+}
+.mastery-quest-mode:hover { background: rgb(209, 155, 89); cursor: pointer; }
+.mastery-quest-confirmation {
+    margin: 12px 0;
+    padding: 14px;
+    border: 1px solid #d5a15f;
+    background: #fff8ed;
+}
+button.spectrum-Button.mastery-quest-confirm-cancel,
+button.spectrum-Button.mastery-quest-confirm-ok {
+    margin: 5px;
+    min-height: 34px;
+    padding: 7px 14px;
+    border-radius: 3px;
+}
+button.spectrum-Button.mastery-quest-confirm-ok {
+    background: #b77932 !important;
+    border-color: #a96f35 !important;
+    color: #fff !important;
+}
+button.spectrum-Button.mastery-quest-confirm-cancel {
+    background: #eef2f6 !important;
+    border-color: #d5dde7 !important;
+    color: #263445 !important;
+}
+button.spectrum-Button.mastery-quest-choice:disabled,
+button.spectrum-Button.mastery-quest-choice[disabled] {
+    opacity: 0.55 !important;
+    cursor: not-allowed !important;
+}
+.mastery-quest-mode {
+    display: block;
+    cursor: pointer;
+    padding: 9px 12px;
+    margin: 4px 0;
+    color: #263445;
+    background: #eef2f6;
+    border: 1px solid #d5dde7;
+    border-radius: 0;
+}
+.mastery-quest-mode.selected {
+    color: #202020;
+    background: #f4dfc4;
+    border-color: #b47d3e;
+    font-weight: 700;
+}
+.mastery-quest-mode:hover { background: rgb(209, 155, 89); cursor: pointer; }
+.mastery-quest-confirmation {
+    margin: 12px 0;
+    padding: 14px;
+    border: 1px solid #d5a15f;
+    background: #fff8ed;
+}
+button.spectrum-Button.mastery-quest-confirm-cancel,
+button.spectrum-Button.mastery-quest-confirm-ok {
+    margin: 5px;
+    min-height: 34px;
+    padding: 7px 14px;
+    border-radius: 3px;
+}
+button.spectrum-Button.mastery-quest-confirm-ok {
+    background: #b77932 !important;
+    border-color: #a96f35 !important;
+    color: #fff !important;
+}
+button.spectrum-Button.mastery-quest-confirm-cancel {
+    background: #eef2f6 !important;
+    border-color: #d5dde7 !important;
+    color: #263445 !important;
+}
+button.spectrum-Button.mastery-quest-choice:disabled,
+button.spectrum-Button.mastery-quest-choice[disabled] {
+    opacity: 0.55 !important;
+    cursor: not-allowed !important;
+}
+
+/* Mastery Quest completion and answer review */
+.mastery-quest-trophy {
+    color: #d4a017;
+    margin-left: 7px;
+    vertical-align: middle;
+}
+.mastery-quest-next-topic-hint {
+    color: #c46a16;
+    display: inline-block;
+    margin: 3px 0 8px;
+    font-size: 0.92em;
+}
+.mastery-quest-review {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 16px 0;
+    padding: 12px;
+    border: 1px solid #d5dde7;
+    background: #fff;
+}
+.mastery-quest-review-item {
+    box-sizing: border-box;
+    margin: 12px 0;
+    padding: 12px;
+    border-left: 4px solid #c58b4d;
+    background: #f7f8fa;
+}
+.mastery-quest-review-item.correct { border-left-color: #269b69; }
+.mastery-quest-review-item.incorrect { border-left-color: #c94c4c; }
+
+/* Mastery Quest completed-session history buttons */
+.mastery-quest-history-item {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 7px 0;
+    padding: 10px 14px;
+
+    color: #263445;
+    background-color: #eef2f6;
+    border: 1px solid #d5dde7;
+    border-radius: 6px;
+
+    cursor: pointer;
+    text-align: left;
+
+    transition: background-color 140ms ease,
+                border-color 140ms ease,
+                box-shadow 140ms ease;
+}
+
+.mastery-quest-history-item:hover {
+    background-color: #f4dfc4;
+    border-color: #b47d3e;
+    box-shadow: 0 2px 6px rgba(38, 52, 69, 0.12);
+}
+
+.mastery-quest-history-item:active {
+    background-color: #e8c99f;
+    border-color: #a96f35;
+}
+
+.mastery-quest-history-item:focus,
+.mastery-quest-history-item:focus-visible {
+    outline: 2px solid #8aa9c8;
+    outline-offset: 2px;
+}
+
+.mastery-quest-history-item.disabled {
+    opacity: 0.55;
+    cursor: wait;
+    pointer-events: none;
+    box-shadow: none;
+}
+
+
+
+/* Unified Learning Progress styles — append to global MyStyle.css */
+
+.learning-progress-list {
+    display: block; width: 100%; box-sizing: border-box;
+    padding: 14px 18px 18px; color: #263445;
+}
+.learning-progress-section-heading {
+    display: block; width: 100%; margin: 14px 0 9px; color: #263445;
+}
+.learning-progress-section-heading h3 {
+    margin: 0; padding: 0 0 9px; font-size: 1.2rem;
+    font-weight: 650; line-height: 1.35; border-bottom: 1px solid #e3e8ee;
+}
+.learning-progress-history-item {
+    display: block; width: 100%; box-sizing: border-box;
+    margin: 8px 0; padding: 13px 16px; color: #263445;
+    background: #fff; border: 1px solid #d9e0e8; border-radius: 9px;
+    cursor: pointer; text-align: left;
+    transition: background-color 140ms ease, border-color 140ms ease,
+                box-shadow 140ms ease;
+}
+.learning-progress-history-item:hover {
+    background: #f8fafc; border-color: #aebdcd;
+    box-shadow: 0 2px 7px rgba(38, 52, 69, 0.08);
+}
+.learning-progress-history-item:focus,
+.learning-progress-history-item:focus-visible {
+    outline: 2px solid #8aa9c8; outline-offset: 2px;
+}
+.learning-progress-detail {
+    display: block; width: 100%; box-sizing: border-box;
+    margin: -1px 0 14px; padding: 16px 18px; color: #263445;
+    background: #f8fafc; border: 1px solid #d9e0e8;
+    border-radius: 0 0 9px 9px;
+}
+.learning-progress-detail .learning-progress-section-heading { margin-top: 12px; }
+.learning-progress-detail-text {
+    display: block; width: 100%; box-sizing: border-box;
+    margin: 5px 0; line-height: 1.5; overflow-wrap: anywhere;
+}
+.learning-progress-detail-text b { color: #263445; }
+.learning-progress-list .spectrum-Button { margin: 6px 0; }
+@media (max-width: 700px) {
+    .learning-progress-list { padding: 10px; }
+    .learning-progress-history-item { padding: 11px 12px; }
+    .learning-progress-detail { padding: 12px; }
+}
+
+/* Board Exam Explore — paper library cards */
+.board-exam-page { padding: 0.75rem; }
+.board-exam-title { font-size: 1.35rem; font-weight: 700; line-height: 1.35; }
+.board-exam-subtitle { line-height: 1.5; opacity: 0.82; margin-bottom: 0.5rem; }
+.board-exam-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem; margin: 0.65rem 0; }
+.board-exam-summary { font-weight: 700; margin: 0.45rem 0; }
+.board-exam-notice { padding: 0.7rem 0.85rem; margin: 0.35rem 0 0.7rem; border-radius: 0.55rem; background: rgba(217,119,6,0.09); line-height: 1.45; }
+.board-exam-paper-list { width: 100%; }
+.board-exam-paper-card { width: 100%; box-sizing: border-box; padding: 0.85rem 1rem; margin: 0.35rem 0; border: 1px solid rgba(100,116,139,0.28); border-radius: 0.7rem; background: rgba(100,116,139,0.045); gap: 0.25rem; }
+.board-exam-card-title { font-size: 1.03rem; font-weight: 700; line-height: 1.4; }
+.board-exam-card-subject { font-weight: 600; opacity: 0.9; margin: 0.1rem 0; }
+.board-exam-card-meta { font-size: 0.9rem; line-height: 1.55; opacity: 0.82; }
+.board-exam-card-status { font-size: 0.88rem; font-weight: 600; line-height: 1.5; margin-top: 0.2rem; }
+.board-exam-card-warning { font-size: 0.83rem; line-height: 1.45; color: #a16207; margin-top: 0.15rem; }
+.board-exam-empty-state { padding: 1rem; opacity: 0.75; }
+.board-exam-pagination { justify-content: center; align-items: center; padding: 0.65rem 0; gap: 0.75rem; }
+@media (max-width: 640px) {
+  .board-exam-page { padding: 0.4rem; }
+  .board-exam-paper-card { padding: 0.7rem; }
+  .board-exam-card-meta { font-size: 0.84rem; }
+}
+
+
+/* Board Exam Explore — PDF action icon hover */
+.board-exam-card-actions .fa:hover,
+.board-exam-card-actions .fa:focus {
+    color: rgb(209, 155, 89) !important;
+    cursor: pointer;
+    transition: color 140ms ease;
+}
+
+/* Board Exam Explore — learner-friendly metadata refinement */
+.board-exam-card-status {
+    color: #6b7280;
+    font-weight: 600;
+}
+.board-exam-card-warning {
+    display: none;
+}
+.board-exam-card-actions .fa {
+    transition: color 140ms ease;
+}
+.board-exam-card-actions .fa:hover,
+.board-exam-card-actions .fa:focus {
+    color: rgb(209, 155, 89) !important;
+    cursor: pointer;
 }
