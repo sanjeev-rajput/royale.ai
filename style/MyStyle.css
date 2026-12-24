@@ -1163,13 +1163,21 @@ button.spectrum-Button.mastery-quest-choice[disabled] {
 
 /* Board Exam Explore — paper library cards */
 .board-exam-page { padding: 0.75rem; }
-.board-exam-title { font-size: 1.35rem; font-weight: 700; line-height: 1.35; }
-.board-exam-subtitle { line-height: 1.5; opacity: 0.82; margin-bottom: 0.5rem; }
+.board-exam-title { font-weight:bold; }
+.board-exam-subtitle { opacity: 0.82;  }
 .board-exam-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem; margin: 0.65rem 0; }
 .board-exam-summary { font-weight: 700; margin: 0.45rem 0; }
 .board-exam-notice { padding: 0.7rem 0.85rem; margin: 0.35rem 0 0.7rem; border-radius: 0.55rem; background: rgba(217,119,6,0.09); line-height: 1.45; }
 .board-exam-paper-list { width: 100%; }
-.board-exam-paper-card { width: 100%; box-sizing: border-box; padding: 0.85rem 1rem; margin: 0.35rem 0; border: 1px solid rgba(100,116,139,0.28); border-radius: 0.7rem; background: rgba(100,116,139,0.045); gap: 0.25rem; }
+.board-exam-paper-card { 
+    display: block; width: 100%; box-sizing: border-box;
+    margin: 8px 0; padding: 13px 16px; color: #263445;
+    background: #fff; border: 1px solid #d9e0e8; border-radius: 9px;
+    text-align: left;
+    transition: background-color 140ms ease, border-color 140ms ease,
+    box-shadow 140ms ease;
+  /*width: 100%; box-sizing: border-box; padding: 0.85rem 1rem; margin: 0.35rem 0; border: 1px solid rgba(100,116,139,0.28); border-radius: 0.7rem; background: rgba(100,116,139,0.045); gap: 0.25rem; */
+  }
 .board-exam-card-title { font-size: 1.03rem; font-weight: 700; line-height: 1.4; }
 .board-exam-card-subject { font-weight: 600; opacity: 0.9; margin: 0.1rem 0; }
 .board-exam-card-meta { font-size: 0.9rem; line-height: 1.55; opacity: 0.82; }
@@ -1207,4 +1215,256 @@ button.spectrum-Button.mastery-quest-choice[disabled] {
 .board-exam-card-actions .fa:focus {
     color: rgb(209, 155, 89) !important;
     cursor: pointer;
+}
+
+
+/* Board Exam Explore — fixed-height layout with independently scrolling paper list.
+   The pagination row remains in normal flex layout and cannot be pushed below the viewport. */
+.board-exam-explore-shell {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+}
+.board-exam-explore-layout {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.board-exam-papers-scroll {
+    display: flex;
+    flex: 1 1 0%;
+    width: 100%;
+    min-height: 0;
+    height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+.board-exam-pagination-fixed {
+    display: flex;
+    flex: 0 0 auto;
+    width: 100%;
+    min-height: 42px;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    padding: 0.65rem 0;
+    background-color: white;
+}
+
+
+
+/* Board Exam Practice — Jewel UI/UX styles */
+.board-exam-practice-shell {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+}
+.board-exam-practice-scroll {
+    flex: 1 1 0%;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    padding-bottom: 1.5rem;
+}
+.board-exam-practice-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+.board-exam-practice-header-text {
+    flex: 1 1 280px;
+    min-width: 0;
+}
+.board-exam-practice-banner {
+    box-sizing: border-box;
+    padding: 0.75rem 1rem;
+    margin: 0.35rem 0 0.75rem;
+    border-radius: 0.65rem;
+    border-left: 4px solid #2563eb;
+    background: rgba(37, 99, 235, 0.07);
+}
+.board-exam-practice-paper-title { font-weight:bold;}
+.board-exam-practice-paper-meta {opacity: 0.82;}
+.board-exam-practice-empty {
+    box-sizing: border-box;
+    padding: 1.5rem 1.25rem;
+    margin: 0.5rem 0 1rem;
+    border: 1px dashed rgba(100, 116, 139, 0.45);
+    border-radius: 0.75rem;
+    background: rgba(100, 116, 139, 0.04);
+    gap: 0.5rem;
+}
+.board-exam-practice-empty-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+.board-exam-practice-empty-body {
+    line-height: 1.5;
+    opacity: 0.82;
+    margin-bottom: 0.35rem;
+}
+.board-exam-practice-workspace {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 1rem;
+}
+@media (min-width: 960px) {
+    .board-exam-practice-workspace {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    .board-exam-practice-pdf-pane {
+        flex: 3 1 0%;
+        min-width: 0;
+    }
+    .board-exam-practice-form-pane {
+        flex: 2 1 0%;
+        min-width: 300px;
+    }
+}
+.board-exam-practice-card {
+    box-sizing: border-box;
+    padding: 0.95rem 1.05rem;
+    border: 1px solid rgba(100, 116, 139, 0.28);
+    border-radius: 0.75rem;
+    background: #ffffff;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+.board-exam-practice-section-title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+.board-exam-practice-hint {
+    color: orange; /*background: rgba(217,119,6,0.09); */
+}
+.board-exam-practice-pdf-host {
+    width: 100%;
+}
+.board-exam-practice-iframe {
+    width: 100%;
+    height: 600px;
+    border: 1px solid #d1d5db;
+    border-radius: 0.55rem;
+    background: #f8fafc;
+    box-sizing: border-box;
+}
+.board-exam-practice-file-box {
+    box-sizing: border-box;
+    padding: 0.75rem;
+    margin: 0.45rem 0;
+    border: 1px dashed rgba(37, 99, 235, 0.35);
+    border-radius: 0.6rem;
+    background: rgba(37, 99, 235, 0.03);
+}
+.board-exam-practice-file-input {
+    display: none;
+}
+.board-exam-practice-file-info {
+    font-size: 0.88rem;
+    word-break: break-word;
+    opacity: 0.9;
+}
+.board-exam-practice-notes-box {
+    width: 100%;
+    margin: 0.35rem 0 0.5rem;
+}
+.board-exam-practice-field-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+.board-exam-practice-char-counter {
+    font-size: 0.8rem;
+    opacity: 0.75;
+}
+.board-exam-practice-char-warn {
+    color: #b45309;
+    font-weight: 700;
+    opacity: 1;
+}
+.board-exam-practice-notes {
+    width: 100%;
+    min-height: 120px;
+    resize: vertical;
+    box-sizing: border-box;
+    padding: 0.6rem 0.7rem;
+    margin: 0.25rem 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.5rem;
+    font: inherit;
+    line-height: 1.45;
+}
+.board-exam-practice-notes:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.14);
+}
+.board-exam-practice-submit-row {
+    margin-top: 0.35rem;
+}
+.board-exam-practice-status {
+    box-sizing: border-box;
+    padding: 0.6rem 0.8rem;
+    margin-top: 0.5rem;
+    border-radius: 0.5rem;
+    font-size: 0.88rem;
+    line-height: 1.4;
+}
+.board-exam-practice-status-info {
+    background: rgba(37, 99, 235, 0.08);
+    color: #1e3a8a;
+}
+.board-exam-practice-status-success {
+    background: rgba(22, 163, 74, 0.1);
+    color: #166534;
+}
+.board-exam-practice-status-error {
+    background: rgba(220, 38, 38, 0.1);
+    color: #991b1b;
+}
+.board-exam-practice-history-card {
+    margin-top: 0.25rem;
+}
+.board-exam-practice-history-list {
+    width: 100%;
+}
+.board-exam-practice-history-item {
+    box-sizing: border-box;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid rgba(100, 116, 139, 0.22);
+    border-radius: 0.6rem;
+    background: rgba(100, 116, 139, 0.03);
+    gap: 0.35rem;
+}
+.board-exam-practice-history-actions {
+    margin-top: 0.35rem;
+}
+.board-exam-practice-delete-btn {
+    color: #b91c1c;
+}
+@media (max-width: 640px) {
+    .board-exam-practice-iframe {
+        height: 420px;
+    }
+    .board-exam-practice-card {
+        padding: 0.75rem;
+    }
 }
