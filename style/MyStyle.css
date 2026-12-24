@@ -1068,7 +1068,10 @@ button.spectrum-Button.mastery-quest-choice[disabled] {
 
 /* Mastery Quest completed-session history buttons */
 .mastery-quest-history-item {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
     width: 100%;
     box-sizing: border-box;
     margin: 7px 0;
@@ -1468,3 +1471,103 @@ button.spectrum-Button.mastery-quest-choice[disabled] {
         padding: 0.75rem;
     }
 }
+
+
+/* Mastery Quest achievement sharing */
+.mastery-quest-share-panel {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 16px 0;
+    padding: 14px;
+    border: 1px solid #d5dde7;
+    border-radius: 10px;
+    background: #fbfcfe;
+}
+.mastery-quest-share-option.selected {
+    color: #202020 !important;
+    background: #f4dfc4 !important;
+    border-color: #b47d3e !important;
+    font-weight: 700;
+}
+.mastery-quest-share-primary {
+    color: #fff !important;
+    background: #1d4ed8 !important;
+    border-color: #1d4ed8 !important;
+    font-weight: 700;
+}
+.mastery-quest-share-primary .spectrum-Button-label { color: #fff !important; }
+.mastery-quest-share-primary:hover { background: #1e40af !important; }
+
+
+/* Mastery Quest sharing: one consistent icon-only action style */
+.mastery-quest-share-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0 14px;
+}
+.mastery-quest-share-icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #d7dee8;
+    border-radius: 9px;
+    background: #ffffff;
+    cursor: pointer;
+    transition: background-color .15s ease, border-color .15s ease, transform .15s ease;
+}
+.mastery-quest-share-icon-button:hover,
+.mastery-quest-share-icon-button:focus {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+    outline: 2px solid transparent;
+}
+.mastery-quest-share-icon-button:active { transform: translateY(1px); }
+.mastery-quest-share-icon-button img {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+
+/* Mastery Quest native public achievement preview and inline sharing controls */
+.mastery-quest-history-content { flex: 1 1 auto; min-width: 0; }
+.mastery-quest-history-share-action {
+    display: inline-flex; align-items: center; justify-content: center;
+    flex: 0 0 40px; width: 40px; height: 40px; border: 1px solid #d7dee8;
+    border-radius: 8px; background: #fff; cursor: pointer;
+}
+.mastery-quest-history-share-action img { display: block; width: 22px; height: 22px; object-fit: contain; }
+.mastery-quest-history-share-action:hover { background: #f1f5f9; border-color: #94a3b8; }
+.mastery-quest-public-preview {
+    box-sizing: border-box; width: 100%; margin: 10px 0; padding: 18px;
+    border: 1px solid #d5dde7; border-radius: 12px; background: #fff;
+}
+.mastery-quest-public-preview .mq-public-preview-heading { text-align: center; font-size: 1.2rem; font-weight: 700; color: #263445; margin-bottom: 8px; }
+.mastery-quest-public-preview .mq-public-preview-name { text-align: center; font-weight: 700; color: #263445; margin: 5px 0; }
+.mastery-quest-public-preview .mq-public-preview-topic { text-align: center; font-size: 1.15rem; font-weight: 700; color: #1d4ed8; margin: 5px 0; }
+.mastery-quest-public-preview .mq-public-preview-meta { text-align: center; color: #64748b; font-size: .82rem; margin: 5px 0; }
+.mastery-quest-public-preview .mq-public-preview-score { text-align: center; font-size: 2rem; line-height: 1.2; font-weight: 800; color: #16835d; margin-top: 12px; }
+.mastery-quest-public-preview .mq-public-preview-score-label { text-align: center; color: #64748b; font-size: .8rem; }
+.mastery-quest-public-preview .mq-public-preview-message { text-align: center; color: #475569; margin: 14px 0; }
+.mastery-quest-public-preview .mq-public-preview-cta { text-align: center; font-weight: 700; color: #1d4ed8; margin-top: 10px; }
+.mastery-quest-share-actions-centered { justify-content: center; }
+.mastery-quest-share-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; margin-top: 14px; }
+.mastery-quest-share-footer-end { justify-content: flex-end; }
+.mastery-quest-share-footer-button, .mastery-quest-share-revoke-button { width: auto !important; min-width: 104px; }
+
+.mastery-quest-public-preview .mq-public-preview-photo { display:flex; justify-content:center; margin:8px 0; }
+.mastery-quest-public-preview .mq-public-preview-photo img { width:64px; height:64px; border-radius:50%; object-fit:cover; }
+
+
+/* Mastery Quest share request feedback */
+.mastery-quest-share-loading { display:flex; align-items:center; gap:9px; margin:10px 0; padding:10px 12px; border-radius:8px; background:#eef5ff; color:#1e40af; font-weight:600; }
+.mq-share-spinner { display:inline-block; width:16px; height:16px; border:2px solid rgba(30,64,175,.22); border-top-color:#1e40af; border-radius:50%; animation:mq-share-spin .75s linear infinite; vertical-align:middle; }
+@keyframes mq-share-spin { to { transform:rotate(360deg); } }
