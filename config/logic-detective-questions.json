@@ -1,0 +1,906 @@
+{
+  "version": 1,
+  "game": "Logic Detective",
+  "questions": [
+    {
+      "id": "LD001",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Apple, Banana, Grapes, Carrot",
+      "options": [
+        "Apple",
+        "Banana",
+        "Grapes",
+        "Carrot"
+      ],
+      "answer": 3,
+      "explanation": "Carrot is a vegetable; the others are fruits."
+    },
+    {
+      "id": "LD002",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Dog, Cat, Rabbit, Eagle",
+      "options": [
+        "Dog",
+        "Cat",
+        "Rabbit",
+        "Eagle"
+      ],
+      "answer": 3,
+      "explanation": "Eagle is a bird; the others are mammals."
+    },
+    {
+      "id": "LD003",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Copper, Iron, Silver, Plastic",
+      "options": [
+        "Copper",
+        "Iron",
+        "Silver",
+        "Plastic"
+      ],
+      "answer": 3,
+      "explanation": "Plastic is not a metal."
+    },
+    {
+      "id": "LD004",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Triangle, Square, Pentagon, Sphere",
+      "options": [
+        "Triangle",
+        "Square",
+        "Pentagon",
+        "Sphere"
+      ],
+      "answer": 3,
+      "explanation": "A sphere is three-dimensional; the others are flat polygons."
+    },
+    {
+      "id": "LD005",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "January, March, Monday, July",
+      "options": [
+        "January",
+        "March",
+        "Monday",
+        "July"
+      ],
+      "answer": 2,
+      "explanation": "Monday is a day of the week; the others are months."
+    },
+    {
+      "id": "LD006",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Rose, Lotus, Lily, Mango",
+      "options": [
+        "Rose",
+        "Lotus",
+        "Lily",
+        "Mango"
+      ],
+      "answer": 3,
+      "explanation": "Mango is a fruit; the others are flowers."
+    },
+    {
+      "id": "LD007",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "2, 3, 5, 9",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "9 is not prime; 2, 3 and 5 are prime numbers."
+    },
+    {
+      "id": "LD008",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "inch, centimetre, kilogram, metre",
+      "options": [
+        "Inch",
+        "Centimetre",
+        "Kilogram",
+        "Metre"
+      ],
+      "answer": 2,
+      "explanation": "Kilogram measures mass; the others measure length."
+    },
+    {
+      "id": "LD009",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Circle, Oval, Rectangle, Cylinder",
+      "options": [
+        "Circle",
+        "Oval",
+        "Rectangle",
+        "Cylinder"
+      ],
+      "answer": 3,
+      "explanation": "Cylinder is a 3D solid; the others are 2D shapes."
+    },
+    {
+      "id": "LD010",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Whale, Dolphin, Shark, Seal",
+      "options": [
+        "Whale",
+        "Dolphin",
+        "Shark",
+        "Seal"
+      ],
+      "answer": 2,
+      "explanation": "Shark is a fish; the others are mammals."
+    },
+    {
+      "id": "LD011",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Violin, Flute, Drum, Guitar",
+      "options": [
+        "Violin",
+        "Flute",
+        "Drum",
+        "Guitar"
+      ],
+      "answer": 1,
+      "explanation": "Flute is a wind instrument; the others are commonly string or percussion instruments? Actually drum is percussion; violin/guitar string. Flute is the only wind instrument."
+    },
+    {
+      "id": "LD012",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "North, South, East, Up",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "Up"
+      ],
+      "answer": 3,
+      "explanation": "Up is a vertical direction; the others are compass directions."
+    },
+    {
+      "id": "LD013",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Seed, Root, Stem, Cloud",
+      "options": [
+        "Seed",
+        "Root",
+        "Stem",
+        "Cloud"
+      ],
+      "answer": 3,
+      "explanation": "Cloud is not a plant part."
+    },
+    {
+      "id": "LD014",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Square, Cube, Rectangle, Triangle",
+      "options": [
+        "Square",
+        "Cube",
+        "Rectangle",
+        "Triangle"
+      ],
+      "answer": 1,
+      "explanation": "Cube is three-dimensional; the others are 2D shapes."
+    },
+    {
+      "id": "LD015",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Monday, Tuesday, April, Friday",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "April",
+        "Friday"
+      ],
+      "answer": 2,
+      "explanation": "April is a month; the others are weekdays."
+    },
+    {
+      "id": "LD016",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Keyboard, Mouse, Monitor, Spoon",
+      "options": [
+        "Keyboard",
+        "Mouse",
+        "Monitor",
+        "Spoon"
+      ],
+      "answer": 3,
+      "explanation": "Spoon is not a computer device."
+    },
+    {
+      "id": "LD017",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Earth, Mars, Venus, Moon",
+      "options": [
+        "Earth",
+        "Mars",
+        "Venus",
+        "Moon"
+      ],
+      "answer": 3,
+      "explanation": "The Moon is a natural satellite; the others are planets."
+    },
+    {
+      "id": "LD018",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Kilometre, Metre, Litre, Centimetre",
+      "options": [
+        "Kilometre",
+        "Metre",
+        "Litre",
+        "Centimetre"
+      ],
+      "answer": 2,
+      "explanation": "Litre measures volume; the others measure length."
+    },
+    {
+      "id": "LD019",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Eagle, Sparrow, Penguin, Bat",
+      "options": [
+        "Eagle",
+        "Sparrow",
+        "Penguin",
+        "Bat"
+      ],
+      "answer": 3,
+      "explanation": "Bat is a mammal; the others are birds."
+    },
+    {
+      "id": "LD020",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Hexagon, Octagon, Pentagon, Sphere",
+      "options": [
+        "Hexagon",
+        "Octagon",
+        "Pentagon",
+        "Sphere"
+      ],
+      "answer": 3,
+      "explanation": "Sphere is not a polygon."
+    },
+    {
+      "id": "LD021",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Complete the relationship: Bird is to nest as bee is to…",
+      "context": "Choose the matching home.",
+      "options": [
+        "Hive",
+        "Den",
+        "Web",
+        "Stable"
+      ],
+      "answer": 0,
+      "explanation": "A nest is a bird's home; a hive is a bee's home."
+    },
+    {
+      "id": "LD022",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Book is to reading as fork is to…",
+      "context": "Choose the matching action.",
+      "options": [
+        "Writing",
+        "Eating",
+        "Cutting",
+        "Drawing"
+      ],
+      "answer": 1,
+      "explanation": "A book is used for reading; a fork is used for eating."
+    },
+    {
+      "id": "LD023",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Puppy is to dog as kitten is to…",
+      "context": "Choose the correct adult animal.",
+      "options": [
+        "Tiger",
+        "Cat",
+        "Goat",
+        "Horse"
+      ],
+      "answer": 1,
+      "explanation": "A puppy is a young dog; a kitten is a young cat."
+    },
+    {
+      "id": "LD024",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Hand is to glove as foot is to…",
+      "context": "Choose the matching item.",
+      "options": [
+        "Hat",
+        "Sock",
+        "Belt",
+        "Scarf"
+      ],
+      "answer": 1,
+      "explanation": "A glove is worn on a hand; a sock is worn on a foot."
+    },
+    {
+      "id": "LD025",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Author is to book as composer is to…",
+      "context": "Choose what the person creates.",
+      "options": [
+        "Painting",
+        "Song",
+        "Building",
+        "Recipe"
+      ],
+      "answer": 1,
+      "explanation": "An author writes a book; a composer creates music."
+    },
+    {
+      "id": "LD026",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "thermometer is to temperature as clock is to…",
+      "context": "Choose what it measures.",
+      "options": [
+        "Distance",
+        "Time",
+        "Weight",
+        "Speed"
+      ],
+      "answer": 1,
+      "explanation": "A thermometer measures temperature; a clock measures time."
+    },
+    {
+      "id": "LD027",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Paw is to cat as hoof is to…",
+      "context": "Choose the animal.",
+      "options": [
+        "Horse",
+        "Eagle",
+        "Fish",
+        "Snake"
+      ],
+      "answer": 0,
+      "explanation": "A cat has paws; a horse has hooves."
+    },
+    {
+      "id": "LD028",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Chef is to kitchen as pilot is to…",
+      "context": "Choose the usual workplace.",
+      "options": [
+        "Hospital",
+        "Cockpit",
+        "Library",
+        "Studio"
+      ],
+      "answer": 1,
+      "explanation": "A chef works in a kitchen; a pilot works in a cockpit. "
+    },
+    {
+      "id": "LD029",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Seed is to plant as egg is to…",
+      "context": "Choose what it can develop into.",
+      "options": [
+        "Stone",
+        "Bird",
+        "Cloud",
+        "River"
+      ],
+      "answer": 1,
+      "explanation": "A seed can grow into a plant; an egg can develop into a bird."
+    },
+    {
+      "id": "LD030",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Eye is to seeing as ear is to…",
+      "context": "Choose the matching sense.",
+      "options": [
+        "Smelling",
+        "Hearing",
+        "Tasting",
+        "Touching"
+      ],
+      "answer": 1,
+      "explanation": "Eyes are used for seeing; ears are used for hearing."
+    },
+    {
+      "id": "LD031",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only things that can fly naturally?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Eagle, butterfly, bat",
+        "Car, kite, eagle",
+        "Bat, submarine, bee",
+        "Penguin, plane, butterfly"
+      ],
+      "answer": 0,
+      "explanation": "Eagles, butterflies and bats can all fly naturally."
+    },
+    {
+      "id": "LD032",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only even numbers?",
+      "context": "Choose the correct group.",
+      "options": [
+        "2, 6, 10",
+        "3, 6, 8",
+        "4, 7, 12",
+        "1, 8, 14"
+      ],
+      "answer": 0,
+      "explanation": "2, 6 and 10 are all divisible by 2."
+    },
+    {
+      "id": "LD033",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only renewable energy sources?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Solar, wind, hydropower",
+        "Coal, solar, petrol",
+        "Natural gas, wind, diesel",
+        "Petrol, coal, nuclear"
+      ],
+      "answer": 0,
+      "explanation": "Solar, wind and hydropower are renewable sources."
+    },
+    {
+      "id": "LD034",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only mammals?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Whale, bat, elephant",
+        "Shark, whale, dog",
+        "Frog, cat, cow",
+        "Eagle, bat, dolphin"
+      ],
+      "answer": 0,
+      "explanation": "Whales, bats and elephants are mammals."
+    },
+    {
+      "id": "LD035",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only 2D shapes?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Circle, triangle, rectangle",
+        "Cube, circle, cone",
+        "Sphere, cylinder, square",
+        "Cone, triangle, cube"
+      ],
+      "answer": 0,
+      "explanation": "Circle, triangle and rectangle are flat 2D shapes."
+    },
+    {
+      "id": "LD036",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only punctuation marks?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Comma, full stop, question mark",
+        "Comma, bracket, triangle",
+        "Colon, number, semicolon",
+        "Apostrophe, fraction, dash"
+      ],
+      "answer": 0,
+      "explanation": "Comma, full stop and question mark are punctuation marks."
+    },
+    {
+      "id": "LD037",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only materials that are usually good electrical conductors?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Copper, aluminium, silver",
+        "Rubber, copper, glass",
+        "Wood, plastic, silver",
+        "Glass, rubber, paper"
+      ],
+      "answer": 0,
+      "explanation": "Copper, aluminium and silver are metals and good conductors."
+    },
+    {
+      "id": "LD038",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only Indian classical dance forms?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Bharatanatyam, Kathak, Odissi",
+        "Bhangra, Salsa, Kathak",
+        "Odissi, Ballet, Garba",
+        "Kathak, Hip-hop, Kuchipudi"
+      ],
+      "answer": 0,
+      "explanation": "Bharatanatyam, Kathak and Odissi are Indian classical dance forms."
+    },
+    {
+      "id": "LD039",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only prime numbers?",
+      "context": "Choose the correct group.",
+      "options": [
+        "2, 5, 11",
+        "3, 9, 13",
+        "1, 7, 17",
+        "5, 15, 19"
+      ],
+      "answer": 0,
+      "explanation": "2, 5 and 11 each have exactly two positive factors."
+    },
+    {
+      "id": "LD040",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only parts of a flowering plant?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Root, stem, leaf, flower",
+        "Root, cloud, leaf, flower",
+        "Stem, rock, seed, leaf",
+        "Flower, soil, root, rain"
+      ],
+      "answer": 0,
+      "explanation": "Root, stem, leaf and flower are plant parts."
+    },
+    {
+      "id": "LD041",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "Riya is taller than Aman. Aman is taller than Dev. Who is the shortest?",
+      "context": "Use the clues to decide.",
+      "options": [
+        "Riya",
+        "Aman",
+        "Dev",
+        "Cannot be determined"
+      ],
+      "answer": 2,
+      "explanation": "The order is Riya, Aman, then Dev. Dev is shortest."
+    },
+    {
+      "id": "LD042",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "All squares are rectangles. This shape is a square. What must be true?",
+      "context": "Choose the conclusion that follows.",
+      "options": [
+        "It is a rectangle",
+        "It is a circle",
+        "It has five sides",
+        "It is not a quadrilateral"
+      ],
+      "answer": 0,
+      "explanation": "Because every square is a rectangle, this square must be a rectangle."
+    },
+    {
+      "id": "LD043",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "Mina, Ravi and Tara each have a different pet: a cat, a fish and a bird. Mina has the cat. Ravi does not have the fish. What does Ravi have?",
+      "context": "Use both clues.",
+      "options": [
+        "Cat",
+        "Fish",
+        "Bird",
+        "Cannot be determined"
+      ],
+      "answer": 2,
+      "explanation": "Mina has the cat, so Ravi and Tara have fish and bird. Ravi is not the fish, so Ravi has the bird."
+    },
+    {
+      "id": "LD044",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "A bus leaves before the train. The train leaves before the plane. Which leaves last?",
+      "context": "Put the events in order.",
+      "options": [
+        "Bus",
+        "Train",
+        "Plane",
+        "Cannot be determined"
+      ],
+      "answer": 2,
+      "explanation": "The order is bus, train, plane. The plane leaves last."
+    },
+    {
+      "id": "LD045",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "Every red box is heavy. Box A is red. What can you conclude?",
+      "context": "Choose the guaranteed conclusion.",
+      "options": [
+        "Box A is heavy",
+        "Every heavy box is red",
+        "Box A is light",
+        "No red box is heavy"
+      ],
+      "answer": 0,
+      "explanation": "If every red box is heavy and A is red, A must be heavy."
+    },
+    {
+      "id": "LD046",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "Four friends stand in a line. Neha is ahead of Omar. Omar is ahead of Pia. Who is ahead of Pia?",
+      "context": "Use the order clues.",
+      "options": [
+        "Only Neha",
+        "Only Omar",
+        "Neha and Omar",
+        "Cannot be determined"
+      ],
+      "answer": 2,
+      "explanation": "Neha is ahead of Omar, and Omar is ahead of Pia; both are ahead of Pia."
+    },
+    {
+      "id": "LD047",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "A code uses ▲ for 1, ■ for 2 and ● for 3. What is ■ ● ▲?",
+      "context": "Decode the symbols.",
+      "options": [
+        "123",
+        "231",
+        "321",
+        "213"
+      ],
+      "answer": 1,
+      "explanation": "■ means 2, ● means 3 and ▲ means 1, so the code is 231."
+    },
+    {
+      "id": "LD048",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "All the lamps in a room are switched off. One lamp is then switched on. How many lamps are on if there were 5 lamps?",
+      "context": "Follow the statement literally.",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Only one lamp was switched on, so one lamp is on."
+    },
+    {
+      "id": "LD049",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "Asha is older than Bela but younger than Charu. Who is the oldest?",
+      "context": "Compare the ages.",
+      "options": [
+        "Asha",
+        "Bela",
+        "Charu",
+        "Cannot be determined"
+      ],
+      "answer": 2,
+      "explanation": "Charu is older than Asha, and Asha is older than Bela."
+    },
+    {
+      "id": "LD050",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "If today is Wednesday, what day will it be in 10 days?",
+      "context": "Count forward by 10 days.",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Monday"
+      ],
+      "answer": 1,
+      "explanation": "Seven days later is Wednesday; three more days makes Saturday."
+    },
+    {
+      "id": "LD051",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "There are three sealed bags labelled Apples, Oranges and Mixed. Every label is wrong. You pick one fruit from the bag labelled Mixed and it is an apple. What is in that bag?",
+      "context": "Use the fact that every label is incorrect.",
+      "options": [
+        "Only apples",
+        "Only oranges",
+        "Mixed fruit",
+        "Cannot be determined"
+      ],
+      "answer": 0,
+      "explanation": "The bag labelled Mixed cannot be mixed. Since the fruit drawn is an apple, that bag contains only apples."
+    },
+    {
+      "id": "LD051",
+      "difficulty": "hard",
+      "type": "odd",
+      "prompt": "Which one does not belong?",
+      "context": "Mercury, Venus, Earth, Pacific",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Pacific"
+      ],
+      "answer": 3,
+      "explanation": "Pacific is an ocean; the others are planets."
+    },
+    {
+      "id": "LD052",
+      "difficulty": "hard",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Square, rhombus, trapezium, cone",
+      "options": [
+        "Square",
+        "Rhombus",
+        "Trapezium",
+        "Cone"
+      ],
+      "answer": 3,
+      "explanation": "Cone is a 3D solid; the others are 2D quadrilaterals."
+    },
+    {
+      "id": "LD053",
+      "difficulty": "hard",
+      "type": "relation",
+      "prompt": "Painter is to brush as writer is to…",
+      "context": "Choose the tool most closely associated.",
+      "options": [
+        "Pen",
+        "Plate",
+        "Hammer",
+        "Compass"
+      ],
+      "answer": 0,
+      "explanation": "A painter commonly uses a brush; a writer commonly uses a pen."
+    },
+    {
+      "id": "LD054",
+      "difficulty": "hard",
+      "type": "relation",
+      "prompt": "Rain is to umbrella as sunlight is to…",
+      "context": "Choose what offers protection.",
+      "options": [
+        "Sunglasses",
+        "Boots",
+        "Gloves",
+        "Scarf"
+      ],
+      "answer": 0,
+      "explanation": "An umbrella protects from rain; sunglasses protect the eyes from bright sunlight."
+    },
+    {
+      "id": "LD055",
+      "difficulty": "hard",
+      "type": "classify",
+      "prompt": "Which group contains only things found in the human skeleton?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Femur, ribs, skull",
+        "Femur, heart, skull",
+        "Lungs, ribs, spine",
+        "Skull, leaf, ribs"
+      ],
+      "answer": 0,
+      "explanation": "Femur, ribs and skull are bones."
+    },
+    {
+      "id": "LD056",
+      "difficulty": "hard",
+      "type": "classify",
+      "prompt": "Which group contains only water states?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Ice, liquid water, water vapour",
+        "Ice, steam, soil",
+        "Rain, rock, vapour",
+        "Snow, smoke, liquid water"
+      ],
+      "answer": 0,
+      "explanation": "Ice is solid, water is liquid and vapour is gas."
+    },
+    {
+      "id": "LD057",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "Sam has more marbles than Lee. Lee has more than Jo. Who has the fewest?",
+      "context": "Compare the quantities.",
+      "options": [
+        "Sam",
+        "Lee",
+        "Jo",
+        "Cannot be determined"
+      ],
+      "answer": 2,
+      "explanation": "Sam has more than Lee, and Lee has more than Jo. Jo has the fewest."
+    },
+    {
+      "id": "LD058",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "A key is either in the drawer or on the table. It is not in the drawer. Where is it?",
+      "context": "Use the two possible locations.",
+      "options": [
+        "In the drawer",
+        "On the table",
+        "In a bag",
+        "Cannot be determined"
+      ],
+      "answer": 1,
+      "explanation": "If it is in one of the two places and not in the drawer, it must be on the table."
+    },
+    {
+      "id": "LD059",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "All members of the chess club play chess. Isha is a member. What follows?",
+      "context": "Choose the certain statement.",
+      "options": [
+        "Isha plays chess",
+        "Isha plays football",
+        "All chess players are club members",
+        "Isha is the club leader"
+      ],
+      "answer": 0,
+      "explanation": "Every club member plays chess, and Isha is a member."
+    }
+  ]
+}

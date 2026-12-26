@@ -1,0 +1,907 @@
+{
+  "version": 2,
+  "game": "Emoji Enigma",
+  "mode": "visual emoji reasoning",
+  "questions": [
+    {
+      "id": "EE001",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Which emoji comes next?",
+      "context": "🌙 ☁️ ✨   🌙 ☁️ ✨   🌙 ☁️ ?",
+      "options": [
+        "✨",
+        "🌙",
+        "☁️",
+        "⭐"
+      ],
+      "answer": 0,
+      "explanation": "The three-icon group repeats: moon, cloud, sparkle."
+    },
+    {
+      "id": "EE002",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Which emoji completes the pattern?",
+      "context": "🔴 🔵 🔴 🔵 🔴 ?",
+      "options": [
+        "🔵",
+        "🔴",
+        "🟢",
+        "🟡"
+      ],
+      "answer": 1,
+      "explanation": "Red and blue alternate; blue follows the last red."
+    },
+    {
+      "id": "EE003",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Find the missing emoji.",
+      "context": "🌞 🌧️ 🌞 🌧️ 🌞 ?",
+      "options": [
+        "🌞",
+        "🌈",
+        "🌧️",
+        "❄️"
+      ],
+      "answer": 2,
+      "explanation": "Sun and rain alternate."
+    },
+    {
+      "id": "EE004",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "What comes next?",
+      "context": "🐶 🐱 🐶 🐱 🐶 ?",
+      "options": [
+        "🐱",
+        "🐶",
+        "🐰",
+        "🐻"
+      ],
+      "answer": 0,
+      "explanation": "Dog and cat alternate."
+    },
+    {
+      "id": "EE005",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Choose the next symbol.",
+      "context": "⬆️ ➡️ ⬇️ ⬅️ ?",
+      "options": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "↗️"
+      ],
+      "answer": 0,
+      "explanation": "The arrow turns clockwise; up follows left."
+    },
+    {
+      "id": "EE006",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Which icon is missing?",
+      "context": "🍎 🍌 🍇 🍎 🍌 ?",
+      "options": [
+        "🍎",
+        "🍇",
+        "🍌",
+        "🍊"
+      ],
+      "answer": 1,
+      "explanation": "The sequence repeats apple, banana, grapes."
+    },
+    {
+      "id": "EE007",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "What comes next?",
+      "context": "⭐ 🌙 ⭐ 🌙 ⭐ ?",
+      "options": [
+        "⭐",
+        "☁️",
+        "🌙",
+        "☀️"
+      ],
+      "answer": 2,
+      "explanation": "Star and moon alternate."
+    },
+    {
+      "id": "EE008",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Complete the sequence.",
+      "context": "🌸 🌼 🌻 🌸 🌼 ?",
+      "options": [
+        "🌻",
+        "🌷",
+        "🌸",
+        "🌼"
+      ],
+      "answer": 0,
+      "explanation": "The three flowers repeat in order."
+    },
+    {
+      "id": "EE009",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Which emoji comes next?",
+      "context": "😀 😐 😢 😀 😐 ?",
+      "options": [
+        "😢",
+        "😀",
+        "😐",
+        "😍"
+      ],
+      "answer": 0,
+      "explanation": "The three faces repeat in the same order."
+    },
+    {
+      "id": "EE010",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Find the next icon.",
+      "context": "🟩 🟩 🟨 🟩 🟩 ?",
+      "options": [
+        "🟩",
+        "🟥",
+        "🟨",
+        "🟦"
+      ],
+      "answer": 2,
+      "explanation": "Two green squares are followed by one yellow square."
+    },
+    {
+      "id": "EE011",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "What comes next?",
+      "context": "🐟 🐠 🐟 🐠 ?",
+      "options": [
+        "🐬",
+        "🐟",
+        "🦀",
+        "🐠"
+      ],
+      "answer": 1,
+      "explanation": "The two fish icons alternate; fish follows."
+    },
+    {
+      "id": "EE012",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Which symbol completes the pattern?",
+      "context": "🌑 🌒 🌓 🌔 ?",
+      "options": [
+        "🌕",
+        "🌑",
+        "🌘",
+        "🌗"
+      ],
+      "answer": 0,
+      "explanation": "The Moon phases progress from new moon toward full moon."
+    },
+    {
+      "id": "EE013",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Find the missing icon.",
+      "context": "🔺 🔻 🔺 🔻 ?",
+      "options": [
+        "🔻",
+        "🔺",
+        "🔶",
+        "🔷"
+      ],
+      "answer": 1,
+      "explanation": "Up and down triangles alternate."
+    },
+    {
+      "id": "EE014",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "What comes next?",
+      "context": "🍋 🍋 🍓 🍋 🍋 ?",
+      "options": [
+        "🍓",
+        "🍋",
+        "🍇",
+        "🍒"
+      ],
+      "answer": 0,
+      "explanation": "Two lemons are followed by one strawberry; repeat."
+    },
+    {
+      "id": "EE015",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Choose the next emoji.",
+      "context": "🚗 🚕 🚌 🚗 🚕 ?",
+      "options": [
+        "🚗",
+        "🚕",
+        "🚆",
+        "🚌"
+      ],
+      "answer": 3,
+      "explanation": "The vehicle sequence repeats car, taxi, bus."
+    },
+    {
+      "id": "EE016",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Which icon is next?",
+      "context": "❤️ 💛 💚 ❤️ 💛 ?",
+      "options": [
+        "💙",
+        "💚",
+        "❤️",
+        "💛"
+      ],
+      "answer": 1,
+      "explanation": "The heart colours repeat red, yellow, green."
+    },
+    {
+      "id": "EE017",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Complete the sequence.",
+      "context": "🌧️ 🌧️ ☀️ 🌧️ 🌧️ ?",
+      "options": [
+        "☁️",
+        "🌧️",
+        "☀️",
+        "🌈"
+      ],
+      "answer": 2,
+      "explanation": "Two rainy-cloud icons are followed by sun."
+    },
+    {
+      "id": "EE018",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Which emoji comes next?",
+      "context": "🐢 🐇 🐢 🐇 ?",
+      "options": [
+        "🐢",
+        "🐇",
+        "🦊",
+        "🐸"
+      ],
+      "answer": 0,
+      "explanation": "Turtle and rabbit alternate."
+    },
+    {
+      "id": "EE019",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Find the missing symbol.",
+      "context": "🎵 🎶 🎵 🎶 ?",
+      "options": [
+        "🎵",
+        "🎼",
+        "🎶",
+        "🎧"
+      ],
+      "answer": 0,
+      "explanation": "The two music notes alternate."
+    },
+    {
+      "id": "EE020",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "What comes next?",
+      "context": "🌍 🌎 🌏 🌍 🌎 ?",
+      "options": [
+        "🌏",
+        "🌍",
+        "🌎",
+        "🌐"
+      ],
+      "answer": 0,
+      "explanation": "The three Earth icons repeat in order."
+    },
+    {
+      "id": "EE021",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which one does not belong?",
+      "context": "🐟 🐬 🦈 🐦",
+      "options": [
+        "🐟",
+        "🐬",
+        "🦈",
+        "🐦"
+      ],
+      "answer": 3,
+      "explanation": "The bird is not a sea creature."
+    },
+    {
+      "id": "EE022",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Pick the odd emoji out.",
+      "context": "🍎 🍐 🍑 🥦",
+      "options": [
+        "🍎",
+        "🍐",
+        "🍑",
+        "🥦"
+      ],
+      "answer": 3,
+      "explanation": "Broccoli is a vegetable; the others are fruits."
+    },
+    {
+      "id": "EE023",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which icon is different?",
+      "context": "🚗 🚌 🚲 🍞",
+      "options": [
+        "🚗",
+        "🚌",
+        "🚲",
+        "🍞"
+      ],
+      "answer": 3,
+      "explanation": "Bread is food, not transport."
+    },
+    {
+      "id": "EE024",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Find the odd one.",
+      "context": "🐶 🐱 🐰 🥕",
+      "options": [
+        "🐶",
+        "🐱",
+        "🐰",
+        "🥕"
+      ],
+      "answer": 3,
+      "explanation": "Carrot is a vegetable; the others are animals."
+    },
+    {
+      "id": "EE025",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which emoji does not fit?",
+      "context": "🎸 🎹 🥁 🍽️",
+      "options": [
+        "🎸",
+        "🎹",
+        "🥁",
+        "🍽️"
+      ],
+      "answer": 3,
+      "explanation": "A plate is not a musical instrument."
+    },
+    {
+      "id": "EE026",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Choose the different icon.",
+      "context": "❄️ 🌨️ ☃️ 🔥",
+      "options": [
+        "❄️",
+        "🌨️",
+        "☃️",
+        "🔥"
+      ],
+      "answer": 3,
+      "explanation": "Fire represents heat; the others are associated with cold."
+    },
+    {
+      "id": "EE027",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which one is not furniture?",
+      "context": "🛏️ 🛋️ 🪑 🍉",
+      "options": [
+        "🛏️",
+        "🛋️",
+        "🪑",
+        "🍉"
+      ],
+      "answer": 3,
+      "explanation": "Watermelon is food, not furniture."
+    },
+    {
+      "id": "EE028",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Pick the odd one out.",
+      "context": "✈️ 🚁 🚀 🥄",
+      "options": [
+        "✈️",
+        "🚁",
+        "🚀",
+        "🥄"
+      ],
+      "answer": 3,
+      "explanation": "A spoon is not a vehicle."
+    },
+    {
+      "id": "EE029",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which icon is different?",
+      "context": "🦁 🐯 🐆 🐸",
+      "options": [
+        "🦁",
+        "🐯",
+        "🐆",
+        "🐸"
+      ],
+      "answer": 3,
+      "explanation": "A frog is an amphibian; the others are big cats."
+    },
+    {
+      "id": "EE030",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which one is not a sport ball?",
+      "context": "⚽ 🏀 🎾 🍰",
+      "options": [
+        "⚽",
+        "🏀",
+        "🎾",
+        "🍰"
+      ],
+      "answer": 3,
+      "explanation": "Cake is food; the others are sports balls."
+    },
+    {
+      "id": "EE031",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which group belongs together?",
+      "context": "🐝 🦋 🐞 ?",
+      "options": [
+        "🐜",
+        "🐠",
+        "🦉",
+        "🐬"
+      ],
+      "answer": 0,
+      "explanation": "These are insects; an ant belongs with the bee, butterfly and ladybird."
+    },
+    {
+      "id": "EE032",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Complete the group.",
+      "context": "🥕 🥔 🥦 ?",
+      "options": [
+        "🍇",
+        "🌽",
+        "🍎",
+        "🍓"
+      ],
+      "answer": 1,
+      "explanation": "Carrot, potato and broccoli are vegetables; corn is also a vegetable."
+    },
+    {
+      "id": "EE033",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which belongs with these?",
+      "context": "🚌 🚗 🚆 ?",
+      "options": [
+        "🚲",
+        "🍉",
+        "🎸",
+        "🐢"
+      ],
+      "answer": 0,
+      "explanation": "Bus, car and train are transport; bicycle belongs."
+    },
+    {
+      "id": "EE034",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Choose the matching icon.",
+      "context": "🎻 🎺 🥁 ?",
+      "options": [
+        "🎹",
+        "⚽",
+        "🧤",
+        "📚"
+      ],
+      "answer": 0,
+      "explanation": "The other icons are musical instruments; piano belongs."
+    },
+    {
+      "id": "EE035",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which belongs in this group?",
+      "context": "🦅 🦉 🦜 ?",
+      "options": [
+        "🐧",
+        "🐸",
+        "🐟",
+        "🐈"
+      ],
+      "answer": 0,
+      "explanation": "All are birds; penguin is also a bird."
+    },
+    {
+      "id": "EE036",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Complete the set.",
+      "context": "🧤 🧣 🧥 ?",
+      "options": [
+        "🩳",
+        "🧦",
+        "🥄",
+        "🕶️"
+      ],
+      "answer": 1,
+      "explanation": "Gloves, scarf and coat are cold-weather clothing; socks fit the group."
+    },
+    {
+      "id": "EE037",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which icon fits?",
+      "context": "🪐 🌍 🌙 ?",
+      "options": [
+        "☄️",
+        "🍎",
+        "🚗",
+        "🎈"
+      ],
+      "answer": 0,
+      "explanation": "These are space objects; a comet belongs."
+    },
+    {
+      "id": "EE038",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Choose the matching item.",
+      "context": "✏️ 📏 📚 ?",
+      "options": [
+        "✂️",
+        "🍕",
+        "🚲",
+        "🐬"
+      ],
+      "answer": 0,
+      "explanation": "Pencil, ruler and books are school supplies; scissors belong."
+    },
+    {
+      "id": "EE039",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which belongs with these?",
+      "context": "🐳 🐙 🦀 ?",
+      "options": [
+        "🦑",
+        "🦁",
+        "🐓",
+        "🐇"
+      ],
+      "answer": 0,
+      "explanation": "Whale, octopus and crab are sea creatures; squid belongs."
+    },
+    {
+      "id": "EE040",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Complete the food group.",
+      "context": "🍚 🍞 🍝 ?",
+      "options": [
+        "🥖",
+        "🥛",
+        "🍓",
+        "🥩"
+      ],
+      "answer": 0,
+      "explanation": "Rice, bread and pasta are grain-based foods; baguette belongs."
+    },
+    {
+      "id": "EE041",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "What comes next in the size pattern?",
+      "context": "🐜 🐁 🐈 ?",
+      "options": [
+        "🐘",
+        "🐜",
+        "🐝",
+        "🐞"
+      ],
+      "answer": 0,
+      "explanation": "The animals increase in size: ant, mouse, cat, then elephant."
+    },
+    {
+      "id": "EE042",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which emoji completes the sequence?",
+      "context": "🌱 🌿 🌳 ?",
+      "options": [
+        "🌲",
+        "🌰",
+        "🍂",
+        "🌷"
+      ],
+      "answer": 0,
+      "explanation": "The plant grows from sprout to leafy plant to tree; another tree follows."
+    },
+    {
+      "id": "EE043",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Choose the next animal.",
+      "context": "🥚 🐣 🐥 ?",
+      "options": [
+        "🐔",
+        "🐟",
+        "🐸",
+        "🐝"
+      ],
+      "answer": 0,
+      "explanation": "The chick hatches and grows into a chicken."
+    },
+    {
+      "id": "EE044",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which icon follows?",
+      "context": "🌧️ 💧 🌊 ?",
+      "options": [
+        "🌊",
+        "☀️",
+        "❄️",
+        "🌪️"
+      ],
+      "answer": 0,
+      "explanation": "Rain forms drops, which gather into flowing water; the wave represents more water."
+    },
+    {
+      "id": "EE045",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Complete the direction pattern.",
+      "context": "↗️ ↘️ ↙️ ?",
+      "options": [
+        "↖️",
+        "↗️",
+        "⬆️",
+        "➡️"
+      ],
+      "answer": 0,
+      "explanation": "The arrow rotates around the four diagonal directions."
+    },
+    {
+      "id": "EE046",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which emoji is next?",
+      "context": "🌅 ☀️ 🌇 ?",
+      "options": [
+        "🌙",
+        "☀️",
+        "🌅",
+        "⭐"
+      ],
+      "answer": 0,
+      "explanation": "Sunrise, daytime sun, sunset, then night."
+    },
+    {
+      "id": "EE047",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Find the next icon.",
+      "context": "🧊 💧 ☁️ ?",
+      "options": [
+        "🌧️",
+        "🔥",
+        "🌞",
+        "🌈"
+      ],
+      "answer": 0,
+      "explanation": "Ice melts to water, evaporates into cloud, then can fall as rain."
+    },
+    {
+      "id": "EE048",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which icon completes the sequence?",
+      "context": "🐛 🦋 🦋 ?",
+      "options": [
+        "🦋",
+        "🐛",
+        "🥚",
+        "🐌"
+      ],
+      "answer": 0,
+      "explanation": "The caterpillar transforms into a butterfly; the adult butterfly remains."
+    },
+    {
+      "id": "EE049",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Choose the next emoji.",
+      "context": "🌑 🌕 🌑 🌕 ?",
+      "options": [
+        "🌑",
+        "🌕",
+        "🌒",
+        "🌓"
+      ],
+      "answer": 0,
+      "explanation": "New moon and full moon alternate."
+    },
+    {
+      "id": "EE050",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which one completes the pattern?",
+      "context": "🔑 🔒 🔑 🔒 ?",
+      "options": [
+        "🔑",
+        "🔒",
+        "🗝️",
+        "🚪"
+      ],
+      "answer": 0,
+      "explanation": "Key and lock alternate."
+    },
+    {
+      "id": "EE051",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Find the missing icon.",
+      "context": "🍂 ❄️ 🌸 ☀️ 🍂 ?",
+      "options": [
+        "❄️",
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "answer": 0,
+      "explanation": "The four seasons repeat: autumn, winter, spring, summer."
+    },
+    {
+      "id": "EE052",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which emoji comes next?",
+      "context": "🟥 🟧 🟨 🟩 ?",
+      "options": [
+        "🟦",
+        "🟥",
+        "🟪",
+        "⬛"
+      ],
+      "answer": 0,
+      "explanation": "The colours move through the rainbow order; blue follows green."
+    },
+    {
+      "id": "EE053",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Choose the next icon.",
+      "context": "🐾 🐾 🐾 🐾 ?",
+      "options": [
+        "🐾",
+        "🐚",
+        "🪶",
+        "🌼"
+      ],
+      "answer": 0,
+      "explanation": "The same paw-print icon repeats."
+    },
+    {
+      "id": "EE054",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which emoji completes the pair pattern?",
+      "context": "🌙 ⭐ ☁️ 🌙 ⭐ ?",
+      "options": [
+        "☁️",
+        "🌙",
+        "⭐",
+        "🌧️"
+      ],
+      "answer": 0,
+      "explanation": "The group moon, star, cloud repeats."
+    },
+    {
+      "id": "EE055",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Find the next icon.",
+      "context": "🍉 🍍 🍉 🍍 ?",
+      "options": [
+        "🍉",
+        "🍍",
+        "🍓",
+        "🍋"
+      ],
+      "answer": 0,
+      "explanation": "Watermelon and pineapple alternate."
+    },
+    {
+      "id": "EE056",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "What comes next?",
+      "context": "🐸 🐸 🐢 🐸 🐸 ?",
+      "options": [
+        "🐢",
+        "🐸",
+        "🐍",
+        "🐊"
+      ],
+      "answer": 0,
+      "explanation": "Two frogs are followed by a turtle; repeat the group."
+    },
+    {
+      "id": "EE057",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which icon completes the sequence?",
+      "context": "⚪ ⚫ ⚫ ⚪ ⚫ ⚫ ?",
+      "options": [
+        "⚪",
+        "⚫",
+        "🔘",
+        "🟤"
+      ],
+      "answer": 0,
+      "explanation": "One white circle followed by two black circles repeats."
+    },
+    {
+      "id": "EE058",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Choose the next emoji.",
+      "context": "🎈 🎁 🎈 🎁 ?",
+      "options": [
+        "🎈",
+        "🎁",
+        "🎂",
+        "🎉"
+      ],
+      "answer": 0,
+      "explanation": "Balloon and gift alternate."
+    },
+    {
+      "id": "EE059",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which symbol is missing?",
+      "context": "⬜ 🔺 ⬜ 🔺 ?",
+      "options": [
+        "⬜",
+        "🔺",
+        "🔵",
+        "🔶"
+      ],
+      "answer": 0,
+      "explanation": "White square and red triangle alternate."
+    },
+    {
+      "id": "EE060",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Find the next emoji.",
+      "context": "🐝 🌼 🐝 🌼 ?",
+      "options": [
+        "🐝",
+        "🌼",
+        "🦋",
+        "🌻"
+      ],
+      "answer": 0,
+      "explanation": "Bee and flower alternate."
+    }
+  ]
+}

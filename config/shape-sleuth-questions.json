@@ -1,0 +1,901 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "SS001",
+      "difficulty": "easy",
+      "sequence": "▲   ▶   ▼   ◀",
+      "options": [
+        "◀",
+        "▶",
+        "▲",
+        "▼"
+      ],
+      "answer": 2,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 90° clockwise each step."
+    },
+    {
+      "id": "SS002",
+      "difficulty": "easy",
+      "sequence": "▲   ▼   ▲   ▼",
+      "options": [
+        "▲",
+        "▼",
+        "◀",
+        "▶"
+      ],
+      "answer": 0,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 180° clockwise each step."
+    },
+    {
+      "id": "SS003",
+      "difficulty": "easy",
+      "sequence": "▶   ▼   ◀   ▲",
+      "options": [
+        "▶",
+        "▼",
+        "◀",
+        "▲"
+      ],
+      "answer": 0,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 90° clockwise each step."
+    },
+    {
+      "id": "SS004",
+      "difficulty": "easy",
+      "sequence": "▶   ◀   ▶   ◀",
+      "options": [
+        "▲",
+        "◀",
+        "▼",
+        "▶"
+      ],
+      "answer": 3,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 180° clockwise each step."
+    },
+    {
+      "id": "SS005",
+      "difficulty": "easy",
+      "sequence": "▼   ◀   ▲   ▶",
+      "options": [
+        "▼",
+        "◀",
+        "▲",
+        "▶"
+      ],
+      "answer": 0,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 90° clockwise each step."
+    },
+    {
+      "id": "SS006",
+      "difficulty": "easy",
+      "sequence": "▼   ▲   ▼   ▲",
+      "options": [
+        "▼",
+        "▲",
+        "◀",
+        "▶"
+      ],
+      "answer": 0,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 180° clockwise each step."
+    },
+    {
+      "id": "SS007",
+      "difficulty": "easy",
+      "sequence": "◀   ▲   ▶   ▼",
+      "options": [
+        "▼",
+        "◀",
+        "▲",
+        "▶"
+      ],
+      "answer": 1,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 90° clockwise each step."
+    },
+    {
+      "id": "SS008",
+      "difficulty": "easy",
+      "sequence": "◀   ▶   ◀   ▶",
+      "options": [
+        "▲",
+        "▼",
+        "▶",
+        "◀"
+      ],
+      "answer": 3,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 180° clockwise each step."
+    },
+    {
+      "id": "SS009",
+      "difficulty": "easy",
+      "sequence": "●   ■   ▲   ●   ■",
+      "options": [
+        "■",
+        "▲",
+        "●",
+        "◆"
+      ],
+      "answer": 1,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS010",
+      "difficulty": "easy",
+      "sequence": "■   ▲   ●   ■   ▲",
+      "options": [
+        "◆",
+        "●",
+        "▲",
+        "■"
+      ],
+      "answer": 1,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS011",
+      "difficulty": "easy",
+      "sequence": "▲   ●   ■   ▲   ●",
+      "options": [
+        "●",
+        "▲",
+        "◆",
+        "■"
+      ],
+      "answer": 3,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS012",
+      "difficulty": "easy",
+      "sequence": "◆   ○   ★   ◆   ○",
+      "options": [
+        "★",
+        "●",
+        "■",
+        "▲"
+      ],
+      "answer": 0,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS013",
+      "difficulty": "easy",
+      "sequence": "○   ★   ◆   ○   ★",
+      "options": [
+        "▲",
+        "■",
+        "●",
+        "◆"
+      ],
+      "answer": 3,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS014",
+      "difficulty": "easy",
+      "sequence": "★   ◆   ○   ★   ◆",
+      "options": [
+        "○",
+        "●",
+        "■",
+        "▲"
+      ],
+      "answer": 0,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS015",
+      "difficulty": "easy",
+      "sequence": "⬟   ●   ✚   ⬟   ●",
+      "options": [
+        "■",
+        "▲",
+        "✚",
+        "●"
+      ],
+      "answer": 2,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS016",
+      "difficulty": "easy",
+      "sequence": "●   ✚   ⬟   ●   ✚",
+      "options": [
+        "●",
+        "▲",
+        "■",
+        "⬟"
+      ],
+      "answer": 3,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS017",
+      "difficulty": "easy",
+      "sequence": "✚   ⬟   ●   ✚   ⬟",
+      "options": [
+        "▲",
+        "●",
+        "◆",
+        "■"
+      ],
+      "answer": 1,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS018",
+      "difficulty": "easy",
+      "sequence": "▲   ■   ●   ▲   ■",
+      "options": [
+        "●",
+        "■",
+        "▲",
+        "◆"
+      ],
+      "answer": 0,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS019",
+      "difficulty": "easy",
+      "sequence": "■   ●   ▲   ■   ●",
+      "options": [
+        "●",
+        "◆",
+        "■",
+        "▲"
+      ],
+      "answer": 3,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS020",
+      "difficulty": "easy",
+      "sequence": "●   ▲   ■   ●   ▲",
+      "options": [
+        "◆",
+        "▲",
+        "●",
+        "■"
+      ],
+      "answer": 3,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats."
+    },
+    {
+      "id": "SS021",
+      "difficulty": "easy",
+      "sequence": "○   ■   ○   ■   ○",
+      "options": [
+        "▲",
+        "■",
+        "●",
+        "○"
+      ],
+      "answer": 1,
+      "rule": "Alternating shapes",
+      "explanation": "The two shapes alternate: first, second, first, second."
+    },
+    {
+      "id": "SS022",
+      "difficulty": "easy",
+      "sequence": "▲   ◆   ▲   ◆   ▲",
+      "options": [
+        "◆",
+        "●",
+        "★",
+        "▲"
+      ],
+      "answer": 0,
+      "rule": "Alternating shapes",
+      "explanation": "The two shapes alternate: first, second, first, second."
+    },
+    {
+      "id": "SS023",
+      "difficulty": "easy",
+      "sequence": "★   ●   ★   ●   ★",
+      "options": [
+        "◆",
+        "▲",
+        "●",
+        "★"
+      ],
+      "answer": 2,
+      "rule": "Alternating shapes",
+      "explanation": "The two shapes alternate: first, second, first, second."
+    },
+    {
+      "id": "SS024",
+      "difficulty": "easy",
+      "sequence": "⬟   ✚   ⬟   ✚   ⬟",
+      "options": [
+        "⬟",
+        "●",
+        "✚",
+        "▲"
+      ],
+      "answer": 2,
+      "rule": "Alternating shapes",
+      "explanation": "The two shapes alternate: first, second, first, second."
+    },
+    {
+      "id": "SS025",
+      "difficulty": "medium",
+      "sequence": "●   ○   ●   ○   ●",
+      "options": [
+        "○",
+        "□",
+        "●",
+        "★"
+      ],
+      "answer": 0,
+      "rule": "Filled and outline",
+      "explanation": "The same shape alternates between filled and outline."
+    },
+    {
+      "id": "SS026",
+      "difficulty": "medium",
+      "sequence": "■   □   ■   □   ■",
+      "options": [
+        "★",
+        "○",
+        "■",
+        "□"
+      ],
+      "answer": 3,
+      "rule": "Filled and outline",
+      "explanation": "The same shape alternates between filled and outline."
+    },
+    {
+      "id": "SS027",
+      "difficulty": "medium",
+      "sequence": "▲   △   ▲   △   ▲",
+      "options": [
+        "○",
+        "▲",
+        "△",
+        "★"
+      ],
+      "answer": 2,
+      "rule": "Filled and outline",
+      "explanation": "The same shape alternates between filled and outline."
+    },
+    {
+      "id": "SS028",
+      "difficulty": "medium",
+      "sequence": "◆   ◇   ◆   ◇   ◆",
+      "options": [
+        "○",
+        "◆",
+        "◇",
+        "★"
+      ],
+      "answer": 2,
+      "rule": "Filled and outline",
+      "explanation": "The same shape alternates between filled and outline."
+    },
+    {
+      "id": "SS029",
+      "difficulty": "medium",
+      "sequence": "●   ● ●   ● ● ●   ● ● ● ●",
+      "options": [
+        "● ● ●",
+        "● ● ● ● ● ●",
+        "● ● ● ● ●",
+        "● ●"
+      ],
+      "answer": 2,
+      "rule": "Growing group",
+      "explanation": "One more identical shape is added each time."
+    },
+    {
+      "id": "SS030",
+      "difficulty": "medium",
+      "sequence": "■   ■ ■   ■ ■ ■   ■ ■ ■ ■",
+      "options": [
+        "■ ■",
+        "■ ■ ■ ■ ■ ■",
+        "■ ■ ■ ■ ■",
+        "■ ■ ■"
+      ],
+      "answer": 2,
+      "rule": "Growing group",
+      "explanation": "One more identical shape is added each time."
+    },
+    {
+      "id": "SS031",
+      "difficulty": "medium",
+      "sequence": "▲   ▲ ▲   ▲ ▲ ▲   ▲ ▲ ▲ ▲",
+      "options": [
+        "▲ ▲ ▲ ▲ ▲",
+        "▲ ▲ ▲ ▲ ▲ ▲",
+        "▲ ▲ ▲",
+        "▲ ▲"
+      ],
+      "answer": 0,
+      "rule": "Growing group",
+      "explanation": "One more identical shape is added each time."
+    },
+    {
+      "id": "SS032",
+      "difficulty": "medium",
+      "sequence": "★   ★ ★   ★ ★ ★   ★ ★ ★ ★",
+      "options": [
+        "★ ★ ★ ★ ★ ★",
+        "★ ★ ★",
+        "★ ★ ★ ★ ★",
+        "★ ★"
+      ],
+      "answer": 2,
+      "rule": "Growing group",
+      "explanation": "One more identical shape is added each time."
+    },
+    {
+      "id": "SS033",
+      "difficulty": "medium",
+      "sequence": "●   ▲   ■   ⬟",
+      "options": [
+        "⬢",
+        "■",
+        "●",
+        "▲"
+      ],
+      "answer": 0,
+      "rule": "Increasing sides",
+      "explanation": "The number of sides increases by one each step (circle is the starting visual cue)."
+    },
+    {
+      "id": "SS034",
+      "difficulty": "medium",
+      "sequence": "▲   ■   ⬟   ⬢",
+      "options": [
+        "⬟",
+        "●",
+        "▲",
+        "■"
+      ],
+      "answer": 1,
+      "rule": "Increasing sides",
+      "explanation": "The number of sides increases by one each step (circle is the starting visual cue)."
+    },
+    {
+      "id": "SS035",
+      "difficulty": "medium",
+      "sequence": "■   ⬟   ⬢   ●",
+      "options": [
+        "■",
+        "⬟",
+        "▲",
+        "●"
+      ],
+      "answer": 2,
+      "rule": "Increasing sides",
+      "explanation": "The number of sides increases by one each step (circle is the starting visual cue)."
+    },
+    {
+      "id": "SS036",
+      "difficulty": "hard",
+      "sequence": "▲   ▷   ▼   ◁",
+      "options": [
+        "◀",
+        "▲",
+        "▼",
+        "▶"
+      ],
+      "answer": 1,
+      "rule": "Rotation and fill",
+      "explanation": "The triangle turns 90° clockwise; filled and outline styles alternate."
+    },
+    {
+      "id": "SS037",
+      "difficulty": "hard",
+      "sequence": "▶   ▽   ◀   △",
+      "options": [
+        "▼",
+        "▲",
+        "◀",
+        "▶"
+      ],
+      "answer": 3,
+      "rule": "Rotation and fill",
+      "explanation": "The triangle turns 90° clockwise; filled and outline styles alternate."
+    },
+    {
+      "id": "SS038",
+      "difficulty": "hard",
+      "sequence": "▼   ◁   ▲   ▷",
+      "options": [
+        "▼",
+        "◀",
+        "▲",
+        "▶"
+      ],
+      "answer": 0,
+      "rule": "Rotation and fill",
+      "explanation": "The triangle turns 90° clockwise; filled and outline styles alternate."
+    },
+    {
+      "id": "SS039",
+      "difficulty": "hard",
+      "sequence": "◀   △   ▶   ▽",
+      "options": [
+        "◀",
+        "▲",
+        "▶",
+        "▼"
+      ],
+      "answer": 0,
+      "rule": "Rotation and fill",
+      "explanation": "The triangle turns 90° clockwise; filled and outline styles alternate."
+    },
+    {
+      "id": "SS040",
+      "difficulty": "hard",
+      "sequence": "●   ▲   ■   ◆   ●   ▲",
+      "options": [
+        "●",
+        "■",
+        "◆",
+        "▲"
+      ],
+      "answer": 1,
+      "rule": "Two interleaved cycles",
+      "explanation": "Read odd and even positions separately; each position follows its own repeating cycle."
+    },
+    {
+      "id": "SS041",
+      "difficulty": "hard",
+      "sequence": "○   ★   □   ✚   ○   ★",
+      "options": [
+        "★",
+        "○",
+        "□",
+        "✚"
+      ],
+      "answer": 2,
+      "rule": "Two interleaved cycles",
+      "explanation": "Read odd and even positions separately; each position follows its own repeating cycle."
+    },
+    {
+      "id": "SS042",
+      "difficulty": "hard",
+      "sequence": "▲   ●   ◆   ■   ▲   ●",
+      "options": [
+        "◆",
+        "■",
+        "●",
+        "▲"
+      ],
+      "answer": 0,
+      "rule": "Two interleaved cycles",
+      "explanation": "Read odd and even positions separately; each position follows its own repeating cycle."
+    },
+    {
+      "id": "SS043",
+      "difficulty": "hard",
+      "sequence": "★   □   ●   ⬟   ★   □",
+      "options": [
+        "⬟",
+        "●",
+        "□",
+        "★"
+      ],
+      "answer": 1,
+      "rule": "Two interleaved cycles",
+      "explanation": "Read odd and even positions separately; each position follows its own repeating cycle."
+    },
+    {
+      "id": "SS044",
+      "difficulty": "hard",
+      "sequence": "▲   ▶   ▼   ◀   ▼",
+      "options": [
+        "◀",
+        "●",
+        "▶",
+        "▲"
+      ],
+      "answer": 2,
+      "rule": "Back-and-forth rotation",
+      "explanation": "The direction rotates clockwise, then reverses and repeats the turn pattern."
+    },
+    {
+      "id": "SS045",
+      "difficulty": "hard",
+      "sequence": "◀   ▲   ▶   ▼   ▶",
+      "options": [
+        "◀",
+        "▼",
+        "■",
+        "▲"
+      ],
+      "answer": 3,
+      "rule": "Back-and-forth rotation",
+      "explanation": "The direction rotates clockwise, then reverses and repeats the turn pattern."
+    },
+    {
+      "id": "SS046",
+      "difficulty": "hard",
+      "sequence": "▼   ◀   ▲   ▶   ▲",
+      "options": [
+        "◀",
+        "◆",
+        "▼",
+        "▶"
+      ],
+      "answer": 0,
+      "rule": "Back-and-forth rotation",
+      "explanation": "The direction rotates clockwise, then reverses and repeats the turn pattern."
+    },
+    {
+      "id": "SS047",
+      "difficulty": "medium",
+      "sequence": "◆   ◇   ◆   ◇   ◆",
+      "options": [
+        "●",
+        "◇",
+        "■",
+        "▲"
+      ],
+      "answer": 1,
+      "rule": "Filled diamond alternation",
+      "explanation": "Filled and outline diamonds alternate."
+    },
+    {
+      "id": "SS048",
+      "difficulty": "medium",
+      "sequence": "★   ☆   ★   ☆   ★",
+      "options": [
+        "☆",
+        "●",
+        "▲",
+        "■"
+      ],
+      "answer": 0,
+      "rule": "Filled star alternation",
+      "explanation": "Filled and outline stars alternate."
+    },
+    {
+      "id": "SS049",
+      "difficulty": "medium",
+      "sequence": "⬟   ⬡   ⬟   ⬡   ⬟",
+      "options": [
+        "●",
+        "⬡",
+        "■",
+        "▲"
+      ],
+      "answer": 1,
+      "rule": "Filled hexagon alternation",
+      "explanation": "Filled and outline hexagons alternate."
+    },
+    {
+      "id": "SS050",
+      "difficulty": "medium",
+      "sequence": "■   ▲   ■   ▲   ■",
+      "options": [
+        "■",
+        "●",
+        "◆",
+        "▲"
+      ],
+      "answer": 3,
+      "rule": "Two-shape alternation",
+      "explanation": "The square and triangle alternate."
+    },
+    {
+      "id": "SS051",
+      "difficulty": "medium",
+      "sequence": "●   ◆   ●   ◆   ●",
+      "options": [
+        "◆",
+        "■",
+        "▲",
+        "●"
+      ],
+      "answer": 0,
+      "rule": "Two-shape alternation",
+      "explanation": "The circle and diamond alternate."
+    },
+    {
+      "id": "SS052",
+      "difficulty": "medium",
+      "sequence": "▲   ★   ▲   ★   ▲",
+      "options": [
+        "▲",
+        "●",
+        "■",
+        "★"
+      ],
+      "answer": 3,
+      "rule": "Two-shape alternation",
+      "explanation": "The triangle and star alternate."
+    },
+    {
+      "id": "SS053",
+      "difficulty": "medium",
+      "sequence": "○   □   ○   □   ○",
+      "options": [
+        "■",
+        "●",
+        "▲",
+        "□"
+      ],
+      "answer": 3,
+      "rule": "Outline alternation",
+      "explanation": "The outline circle and outline square alternate."
+    },
+    {
+      "id": "SS054",
+      "difficulty": "medium",
+      "sequence": "◆   ●   ◆   ●   ◆",
+      "options": [
+        "◆",
+        "■",
+        "▲",
+        "●"
+      ],
+      "answer": 3,
+      "rule": "Two-shape alternation",
+      "explanation": "The diamond and circle alternate."
+    },
+    {
+      "id": "SS055",
+      "difficulty": "medium",
+      "sequence": "✚   ★   ✚   ★   ✚",
+      "options": [
+        "■",
+        "●",
+        "★",
+        "▲"
+      ],
+      "answer": 2,
+      "rule": "Two-shape alternation",
+      "explanation": "The cross and star alternate."
+    },
+    {
+      "id": "SS056",
+      "difficulty": "hard",
+      "sequence": "●   ▲   ○   △   ●   ▲",
+      "options": [
+        "○",
+        "■",
+        "▲",
+        "●"
+      ],
+      "answer": 0,
+      "rule": "Shape and fill cycle",
+      "explanation": "The circle/triangle pair repeats, with filled shapes in the first pair and outlines in the second."
+    },
+    {
+      "id": "SS057",
+      "difficulty": "hard",
+      "sequence": "■   ◆   □   ◇   ■   ◆",
+      "options": [
+        "□",
+        "●",
+        "▲",
+        "■"
+      ],
+      "answer": 0,
+      "rule": "Shape and fill cycle",
+      "explanation": "Square and diamond alternate; each appears filled, then outlined."
+    },
+    {
+      "id": "SS058",
+      "difficulty": "hard",
+      "sequence": "★   ●   ☆   ○   ★   ●",
+      "options": [
+        "■",
+        "☆",
+        "●",
+        "▲"
+      ],
+      "answer": 1,
+      "rule": "Shape and fill cycle",
+      "explanation": "Star and circle alternate, and filled/outline styles alternate."
+    },
+    {
+      "id": "SS059",
+      "difficulty": "hard",
+      "sequence": "▲   ■   △   □   ▲   ■",
+      "options": [
+        "●",
+        "■",
+        "△",
+        "▲"
+      ],
+      "answer": 2,
+      "rule": "Shape and fill cycle",
+      "explanation": "Triangle and square alternate; each changes from filled to outline."
+    },
+    {
+      "id": "SS060",
+      "difficulty": "hard",
+      "sequence": "◆   ★   ◇   ☆   ◆   ★",
+      "options": [
+        "▲",
+        "■",
+        "◇",
+        "●"
+      ],
+      "answer": 2,
+      "rule": "Shape and fill cycle",
+      "explanation": "Diamond and star alternate, with filled and outline versions."
+    },
+    {
+      "id": "SS061",
+      "difficulty": "hard",
+      "sequence": "⬟   ●   ⬡   ○   ⬟   ●",
+      "options": [
+        "■",
+        "●",
+        "⬡",
+        "▲"
+      ],
+      "answer": 2,
+      "rule": "Shape and fill cycle",
+      "explanation": "Pentagon and circle alternate; filled and outline versions alternate."
+    },
+    {
+      "id": "SS062",
+      "difficulty": "hard",
+      "sequence": "▶   ○   ▼   □   ◀   ○",
+      "options": [
+        "◆",
+        "●",
+        "■",
+        "▲"
+      ],
+      "answer": 3,
+      "rule": "Two interleaved patterns",
+      "explanation": "Odd positions rotate the triangle clockwise; even positions alternate circle and square."
+    },
+    {
+      "id": "SS063",
+      "difficulty": "hard",
+      "sequence": "▲   ●   ▶   ■   ▼   ●",
+      "options": [
+        "▲",
+        "◀",
+        "■",
+        "●"
+      ],
+      "answer": 1,
+      "rule": "Two interleaved patterns",
+      "explanation": "Odd positions rotate the triangle clockwise; even positions alternate circle and square."
+    },
+    {
+      "id": "SS064",
+      "difficulty": "hard",
+      "sequence": "◀   □   ▲   ○   ▶   □",
+      "options": [
+        "●",
+        "▲",
+        "■",
+        "▼"
+      ],
+      "answer": 3,
+      "rule": "Two interleaved patterns",
+      "explanation": "Odd positions rotate the triangle clockwise; even positions alternate square and circle."
+    }
+  ]
+}

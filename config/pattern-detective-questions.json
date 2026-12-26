@@ -1,0 +1,1412 @@
+{
+  "version": 1,
+  "game": "Pattern Detective",
+  "questionCount": 100,
+  "questions": [
+    {
+      "id": "PD001",
+      "sequence": "2, 4, 6, 8, ?",
+      "options": [
+        "14",
+        "8",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 2. Add 2 to 8 to get 10.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD002",
+      "sequence": "5, 12, 19, 26, ?",
+      "options": [
+        "47",
+        "33",
+        "26",
+        "40"
+      ],
+      "answer": 1,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 7. Add 7 to 26 to get 33.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD003",
+      "sequence": "8, 20, 32, 44, ?",
+      "options": [
+        "56",
+        "44",
+        "68",
+        "80"
+      ],
+      "answer": 0,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 12. Add 12 to 44 to get 56.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD004",
+      "sequence": "11, 15, 19, 23, ?",
+      "options": [
+        "23",
+        "27",
+        "31",
+        "35"
+      ],
+      "answer": 1,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 4. Add 4 to 23 to get 27.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD005",
+      "sequence": "14, 23, 32, 41, ?",
+      "options": [
+        "41",
+        "68",
+        "59",
+        "50"
+      ],
+      "answer": 3,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 9. Add 9 to 41 to get 50.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD006",
+      "sequence": "17, 31, 45, 59, ?",
+      "options": [
+        "101",
+        "87",
+        "73",
+        "59"
+      ],
+      "answer": 2,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 14. Add 14 to 59 to get 73.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD007",
+      "sequence": "20, 26, 32, 38, ?",
+      "options": [
+        "50",
+        "38",
+        "44",
+        "56"
+      ],
+      "answer": 2,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 6. Add 6 to 38 to get 44.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD008",
+      "sequence": "4, 15, 26, 37, ?",
+      "options": [
+        "70",
+        "59",
+        "48",
+        "37"
+      ],
+      "answer": 2,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 11. Add 11 to 37 to get 48.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD009",
+      "sequence": "7, 10, 13, 16, ?",
+      "options": [
+        "16",
+        "22",
+        "25",
+        "19"
+      ],
+      "answer": 3,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 3. Add 3 to 16 to get 19.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD010",
+      "sequence": "10, 18, 26, 34, ?",
+      "options": [
+        "50",
+        "34",
+        "42",
+        "58"
+      ],
+      "answer": 2,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 8. Add 8 to 34 to get 42.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD011",
+      "sequence": "13, 26, 39, 52, ?",
+      "options": [
+        "65",
+        "91",
+        "78",
+        "52"
+      ],
+      "answer": 0,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 13. Add 13 to 52 to get 65.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD012",
+      "sequence": "16, 21, 26, 31, ?",
+      "options": [
+        "41",
+        "36",
+        "46",
+        "31"
+      ],
+      "answer": 1,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 5. Add 5 to 31 to get 36.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD013",
+      "sequence": "19, 29, 39, 49, ?",
+      "options": [
+        "49",
+        "59",
+        "69",
+        "79"
+      ],
+      "answer": 1,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 10. Add 10 to 49 to get 59.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD014",
+      "sequence": "3, 5, 7, 9, ?",
+      "options": [
+        "15",
+        "13",
+        "9",
+        "11"
+      ],
+      "answer": 3,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 2. Add 2 to 9 to get 11.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD015",
+      "sequence": "6, 13, 20, 27, ?",
+      "options": [
+        "34",
+        "48",
+        "41",
+        "27"
+      ],
+      "answer": 0,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 7. Add 7 to 27 to get 34.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD016",
+      "sequence": "9, 21, 33, 45, ?",
+      "options": [
+        "57",
+        "81",
+        "69",
+        "45"
+      ],
+      "answer": 0,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 12. Add 12 to 45 to get 57.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD017",
+      "sequence": "12, 16, 20, 24, ?",
+      "options": [
+        "24",
+        "36",
+        "32",
+        "28"
+      ],
+      "answer": 3,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 4. Add 4 to 24 to get 28.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD018",
+      "sequence": "15, 24, 33, 42, ?",
+      "options": [
+        "60",
+        "69",
+        "51",
+        "42"
+      ],
+      "answer": 2,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 9. Add 9 to 42 to get 51.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD019",
+      "sequence": "18, 32, 46, 60, ?",
+      "options": [
+        "102",
+        "60",
+        "88",
+        "74"
+      ],
+      "answer": 3,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 14. Add 14 to 60 to get 74.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD020",
+      "sequence": "2, 8, 14, 20, ?",
+      "options": [
+        "26",
+        "32",
+        "20",
+        "38"
+      ],
+      "answer": 0,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 6. Add 6 to 20 to get 26.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD021",
+      "sequence": "5, 16, 27, 38, ?",
+      "options": [
+        "60",
+        "38",
+        "49",
+        "71"
+      ],
+      "answer": 2,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 11. Add 11 to 38 to get 49.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD022",
+      "sequence": "8, 11, 14, 17, ?",
+      "options": [
+        "26",
+        "17",
+        "23",
+        "20"
+      ],
+      "answer": 3,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 3. Add 3 to 17 to get 20.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD023",
+      "sequence": "11, 19, 27, 35, ?",
+      "options": [
+        "43",
+        "59",
+        "51",
+        "35"
+      ],
+      "answer": 0,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 8. Add 8 to 35 to get 43.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD024",
+      "sequence": "14, 27, 40, 53, ?",
+      "options": [
+        "92",
+        "53",
+        "66",
+        "79"
+      ],
+      "answer": 2,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 13. Add 13 to 53 to get 66.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD025",
+      "sequence": "17, 22, 27, 32, ?",
+      "options": [
+        "32",
+        "37",
+        "42",
+        "47"
+      ],
+      "answer": 1,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 5. Add 5 to 32 to get 37.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD026",
+      "sequence": "1, 2, 4, 8, ?",
+      "options": [
+        "18",
+        "8",
+        "17",
+        "16"
+      ],
+      "answer": 3,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 2. 8 × 2 = 16.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD027",
+      "sequence": "2, 6, 18, 54, ?",
+      "options": [
+        "165",
+        "164",
+        "162",
+        "54"
+      ],
+      "answer": 2,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 3. 54 × 3 = 162.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD028",
+      "sequence": "3, 12, 48, 192, ?",
+      "options": [
+        "772",
+        "771",
+        "192",
+        "768"
+      ],
+      "answer": 3,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 4. 192 × 4 = 768.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD029",
+      "sequence": "4, 8, 16, 32, ?",
+      "options": [
+        "32",
+        "64",
+        "68",
+        "66"
+      ],
+      "answer": 1,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 2. 32 × 2 = 64.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD030",
+      "sequence": "5, 15, 45, 135, ?",
+      "options": [
+        "405",
+        "135",
+        "408",
+        "410"
+      ],
+      "answer": 0,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 3. 135 × 3 = 405.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD031",
+      "sequence": "1, 4, 16, 64, ?",
+      "options": [
+        "257",
+        "260",
+        "256",
+        "64"
+      ],
+      "answer": 2,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 4. 64 × 4 = 256.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD032",
+      "sequence": "2, 4, 8, 16, ?",
+      "options": [
+        "33",
+        "16",
+        "34",
+        "32"
+      ],
+      "answer": 3,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 2. 16 × 2 = 32.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD033",
+      "sequence": "3, 9, 27, 81, ?",
+      "options": [
+        "246",
+        "243",
+        "244",
+        "81"
+      ],
+      "answer": 1,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 3. 81 × 3 = 243.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD034",
+      "sequence": "4, 16, 64, 256, ?",
+      "options": [
+        "1024",
+        "256",
+        "1028",
+        "1025"
+      ],
+      "answer": 0,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 4. 256 × 4 = 1024.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD035",
+      "sequence": "5, 10, 20, 40, ?",
+      "options": [
+        "82",
+        "85",
+        "80",
+        "40"
+      ],
+      "answer": 2,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 2. 40 × 2 = 80.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD036",
+      "sequence": "1, 3, 9, 27, ?",
+      "options": [
+        "27",
+        "82",
+        "84",
+        "81"
+      ],
+      "answer": 3,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 3. 27 × 3 = 81.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD037",
+      "sequence": "2, 8, 32, 128, ?",
+      "options": [
+        "516",
+        "512",
+        "514",
+        "128"
+      ],
+      "answer": 1,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 4. 128 × 4 = 512.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD038",
+      "sequence": "3, 6, 12, 24, ?",
+      "options": [
+        "48",
+        "51",
+        "50",
+        "24"
+      ],
+      "answer": 0,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 2. 24 × 2 = 48.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD039",
+      "sequence": "4, 12, 36, 108, ?",
+      "options": [
+        "327",
+        "108",
+        "324",
+        "328"
+      ],
+      "answer": 2,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 3. 108 × 3 = 324.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD040",
+      "sequence": "5, 20, 80, 320, ?",
+      "options": [
+        "1284",
+        "1280",
+        "320",
+        "1285"
+      ],
+      "answer": 1,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 4. 320 × 4 = 1280.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "PD041",
+      "sequence": "1, 4, 9, 16, ?",
+      "options": [
+        "25",
+        "26",
+        "29",
+        "23"
+      ],
+      "answer": 0,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 0: the next is 5² + 0 = 25.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD042",
+      "sequence": "5, 10, 17, 26, ?",
+      "options": [
+        "37",
+        "41",
+        "35",
+        "38"
+      ],
+      "answer": 0,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 1: the next is 6² + 1 = 37.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD043",
+      "sequence": "11, 18, 27, 38, ?",
+      "options": [
+        "52",
+        "55",
+        "49",
+        "51"
+      ],
+      "answer": 3,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 2: the next is 7² + 2 = 51.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD044",
+      "sequence": "4, 7, 12, 19, ?",
+      "options": [
+        "32",
+        "28",
+        "26",
+        "29"
+      ],
+      "answer": 1,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 3: the next is 5² + 3 = 28.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD045",
+      "sequence": "4, 9, 16, 25, ?",
+      "options": [
+        "36",
+        "37",
+        "40",
+        "34"
+      ],
+      "answer": 0,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 0: the next is 6² + 0 = 36.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD046",
+      "sequence": "10, 17, 26, 37, ?",
+      "options": [
+        "54",
+        "51",
+        "50",
+        "48"
+      ],
+      "answer": 2,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 1: the next is 7² + 1 = 50.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD047",
+      "sequence": "3, 6, 11, 18, ?",
+      "options": [
+        "31",
+        "28",
+        "27",
+        "25"
+      ],
+      "answer": 2,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 2: the next is 5² + 2 = 27.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD048",
+      "sequence": "7, 12, 19, 28, ?",
+      "options": [
+        "39",
+        "37",
+        "43",
+        "40"
+      ],
+      "answer": 0,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 3: the next is 6² + 3 = 39.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD049",
+      "sequence": "9, 16, 25, 36, ?",
+      "options": [
+        "53",
+        "47",
+        "49",
+        "50"
+      ],
+      "answer": 2,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 0: the next is 7² + 0 = 49.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD050",
+      "sequence": "2, 5, 10, 17, ?",
+      "options": [
+        "27",
+        "26",
+        "24",
+        "30"
+      ],
+      "answer": 1,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 1: the next is 5² + 1 = 26.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD051",
+      "sequence": "2, 9, 28, 65, ?",
+      "options": [
+        "123",
+        "127",
+        "134",
+        "126"
+      ],
+      "answer": 3,
+      "rule": "Cube numbers",
+      "explanation": "The terms are consecutive cubes plus 1: the next is 5³ + 1 = 126.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD052",
+      "sequence": "10, 29, 66, 127, ?",
+      "options": [
+        "219",
+        "215",
+        "218",
+        "226"
+      ],
+      "answer": 2,
+      "rule": "Cube numbers",
+      "explanation": "The terms are consecutive cubes plus 2: the next is 6³ + 2 = 218.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD053",
+      "sequence": "1, 8, 27, 64, ?",
+      "options": [
+        "122",
+        "133",
+        "126",
+        "125"
+      ],
+      "answer": 3,
+      "rule": "Cube numbers",
+      "explanation": "The terms are consecutive cubes plus 0: the next is 5³ + 0 = 125.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD054",
+      "sequence": "9, 28, 65, 126, ?",
+      "options": [
+        "225",
+        "217",
+        "214",
+        "218"
+      ],
+      "answer": 1,
+      "rule": "Cube numbers",
+      "explanation": "The terms are consecutive cubes plus 1: the next is 6³ + 1 = 217.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD055",
+      "sequence": "3, 10, 29, 66, ?",
+      "options": [
+        "128",
+        "127",
+        "124",
+        "135"
+      ],
+      "answer": 1,
+      "rule": "Cube numbers",
+      "explanation": "The terms are consecutive cubes plus 2: the next is 5³ + 2 = 127.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD056",
+      "sequence": "1, 2, 3, 5, ?",
+      "options": [
+        "7",
+        "10",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 3 + 5 = 8.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD057",
+      "sequence": "2, 4, 6, 10, ?",
+      "options": [
+        "17",
+        "20",
+        "15",
+        "16"
+      ],
+      "answer": 3,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 6 + 10 = 16.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD058",
+      "sequence": "3, 6, 9, 15, ?",
+      "options": [
+        "24",
+        "30",
+        "25",
+        "23"
+      ],
+      "answer": 0,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 9 + 15 = 24.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD059",
+      "sequence": "4, 8, 12, 20, ?",
+      "options": [
+        "33",
+        "31",
+        "32",
+        "40"
+      ],
+      "answer": 2,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 12 + 20 = 32.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD060",
+      "sequence": "5, 6, 11, 17, ?",
+      "options": [
+        "28",
+        "29",
+        "34",
+        "27"
+      ],
+      "answer": 0,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 11 + 17 = 28.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD061",
+      "sequence": "6, 8, 14, 22, ?",
+      "options": [
+        "35",
+        "37",
+        "36",
+        "44"
+      ],
+      "answer": 2,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 14 + 22 = 36.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD062",
+      "sequence": "1, 4, 5, 9, ?",
+      "options": [
+        "15",
+        "18",
+        "14",
+        "13"
+      ],
+      "answer": 2,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 5 + 9 = 14.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD063",
+      "sequence": "2, 6, 8, 14, ?",
+      "options": [
+        "22",
+        "21",
+        "28",
+        "23"
+      ],
+      "answer": 0,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 8 + 14 = 22.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD064",
+      "sequence": "3, 4, 7, 11, ?",
+      "options": [
+        "19",
+        "22",
+        "17",
+        "18"
+      ],
+      "answer": 3,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 7 + 11 = 18.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD065",
+      "sequence": "4, 6, 10, 16, ?",
+      "options": [
+        "26",
+        "25",
+        "32",
+        "27"
+      ],
+      "answer": 0,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 10 + 16 = 26.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD066",
+      "sequence": "5, 8, 13, 21, ?",
+      "options": [
+        "35",
+        "33",
+        "34",
+        "42"
+      ],
+      "answer": 2,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 13 + 21 = 34.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD067",
+      "sequence": "6, 10, 16, 26, ?",
+      "options": [
+        "41",
+        "43",
+        "52",
+        "42"
+      ],
+      "answer": 3,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 16 + 26 = 42.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD068",
+      "sequence": "1, 2, 3, 5, ?",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "10"
+      ],
+      "answer": 1,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 3 + 5 = 8.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD069",
+      "sequence": "2, 4, 6, 10, ?",
+      "options": [
+        "16",
+        "20",
+        "17",
+        "15"
+      ],
+      "answer": 0,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 6 + 10 = 16.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD070",
+      "sequence": "3, 6, 9, 15, ?",
+      "options": [
+        "25",
+        "24",
+        "23",
+        "30"
+      ],
+      "answer": 1,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 9 + 15 = 24.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "PD071",
+      "sequence": "18, 20, 23, 27, ?",
+      "options": [
+        "29",
+        "31",
+        "32",
+        "34"
+      ],
+      "answer": 2,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 1 each time. The next increase is 5, giving 32.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD072",
+      "sequence": "21, 24, 29, 36, ?",
+      "options": [
+        "45",
+        "39",
+        "44",
+        "47"
+      ],
+      "answer": 0,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 2 each time. The next increase is 9, giving 45.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD073",
+      "sequence": "24, 28, 35, 45, ?",
+      "options": [
+        "49",
+        "58",
+        "60",
+        "57"
+      ],
+      "answer": 1,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 3 each time. The next increase is 13, giving 58.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD074",
+      "sequence": "27, 32, 38, 45, ?",
+      "options": [
+        "52",
+        "53",
+        "55",
+        "50"
+      ],
+      "answer": 1,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 1 each time. The next increase is 8, giving 53.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD075",
+      "sequence": "30, 36, 44, 54, ?",
+      "options": [
+        "60",
+        "66",
+        "68",
+        "65"
+      ],
+      "answer": 1,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 2 each time. The next increase is 12, giving 66.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD076",
+      "sequence": "33, 35, 40, 48, ?",
+      "options": [
+        "61",
+        "50",
+        "59",
+        "58"
+      ],
+      "answer": 2,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 3 each time. The next increase is 11, giving 59.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD077",
+      "sequence": "36, 39, 43, 48, ?",
+      "options": [
+        "51",
+        "54",
+        "56",
+        "53"
+      ],
+      "answer": 1,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 1 each time. The next increase is 6, giving 54.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD078",
+      "sequence": "18, 22, 28, 36, ?",
+      "options": [
+        "40",
+        "45",
+        "46",
+        "48"
+      ],
+      "answer": 2,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 2 each time. The next increase is 10, giving 46.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD079",
+      "sequence": "21, 26, 34, 45, ?",
+      "options": [
+        "61",
+        "59",
+        "50",
+        "58"
+      ],
+      "answer": 1,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 3 each time. The next increase is 14, giving 59.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD080",
+      "sequence": "24, 30, 37, 45, ?",
+      "options": [
+        "56",
+        "51",
+        "53",
+        "54"
+      ],
+      "answer": 3,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 1 each time. The next increase is 9, giving 54.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD081",
+      "sequence": "27, 29, 33, 39, ?",
+      "options": [
+        "41",
+        "47",
+        "49",
+        "46"
+      ],
+      "answer": 1,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 2 each time. The next increase is 8, giving 47.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD082",
+      "sequence": "30, 33, 39, 48, ?",
+      "options": [
+        "62",
+        "60",
+        "59",
+        "51"
+      ],
+      "answer": 1,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 3 each time. The next increase is 12, giving 60.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD083",
+      "sequence": "33, 37, 42, 48, ?",
+      "options": [
+        "55",
+        "52",
+        "57",
+        "54"
+      ],
+      "answer": 0,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 1 each time. The next increase is 7, giving 55.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD084",
+      "sequence": "36, 41, 48, 57, ?",
+      "options": [
+        "70",
+        "62",
+        "68",
+        "67"
+      ],
+      "answer": 2,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 2 each time. The next increase is 11, giving 68.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD085",
+      "sequence": "18, 24, 33, 45, ?",
+      "options": [
+        "60",
+        "62",
+        "59",
+        "51"
+      ],
+      "answer": 0,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 3 each time. The next increase is 15, giving 60.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD086",
+      "sequence": "3, 5, 10, 12, ?",
+      "options": [
+        "24",
+        "14",
+        "16",
+        "12"
+      ],
+      "answer": 1,
+      "rule": "Alternating addition and multiplication",
+      "explanation": "Alternate +2, then ×2. The next step is 12 + 2 = 14.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD087",
+      "sequence": "4, 7, 14, 17, ?",
+      "options": [
+        "23",
+        "34",
+        "20",
+        "18"
+      ],
+      "answer": 2,
+      "rule": "Alternating addition and multiplication",
+      "explanation": "Alternate +3, then ×2. The next step is 17 + 3 = 20.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD088",
+      "sequence": "5, 9, 18, 22, ?",
+      "options": [
+        "24",
+        "44",
+        "30",
+        "26"
+      ],
+      "answer": 3,
+      "rule": "Alternating addition and multiplication",
+      "explanation": "Alternate +4, then ×2. The next step is 22 + 4 = 26.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD089",
+      "sequence": "6, 11, 22, 27, ?",
+      "options": [
+        "37",
+        "30",
+        "54",
+        "32"
+      ],
+      "answer": 3,
+      "rule": "Alternating addition and multiplication",
+      "explanation": "Alternate +5, then ×2. The next step is 27 + 5 = 32.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD090",
+      "sequence": "7, 9, 18, 20, ?",
+      "options": [
+        "40",
+        "24",
+        "22",
+        "20"
+      ],
+      "answer": 2,
+      "rule": "Alternating addition and multiplication",
+      "explanation": "Alternate +2, then ×2. The next step is 20 + 2 = 22.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD091",
+      "sequence": "8, 11, 22, 25, ?",
+      "options": [
+        "31",
+        "50",
+        "28",
+        "26"
+      ],
+      "answer": 2,
+      "rule": "Alternating addition and multiplication",
+      "explanation": "Alternate +3, then ×2. The next step is 25 + 3 = 28.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD092",
+      "sequence": "9, 13, 26, 30, ?",
+      "options": [
+        "60",
+        "38",
+        "34",
+        "32"
+      ],
+      "answer": 2,
+      "rule": "Alternating addition and multiplication",
+      "explanation": "Alternate +4, then ×2. The next step is 30 + 4 = 34.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD093",
+      "sequence": "10, 15, 30, 35, ?",
+      "options": [
+        "45",
+        "70",
+        "38",
+        "40"
+      ],
+      "answer": 3,
+      "rule": "Alternating addition and multiplication",
+      "explanation": "Alternate +5, then ×2. The next step is 35 + 5 = 40.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD094",
+      "sequence": "50, 46, 41, 35, ?",
+      "options": [
+        "28",
+        "30",
+        "26",
+        "29"
+      ],
+      "answer": 0,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 4, 5, 6; next subtract 7. The answer is 28.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD095",
+      "sequence": "54, 52, 49, 45, ?",
+      "options": [
+        "38",
+        "41",
+        "42",
+        "40"
+      ],
+      "answer": 3,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 2, 3, 4; next subtract 5. The answer is 40.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD096",
+      "sequence": "58, 55, 51, 46, ?",
+      "options": [
+        "42",
+        "38",
+        "41",
+        "40"
+      ],
+      "answer": 3,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 3, 4, 5; next subtract 6. The answer is 40.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD097",
+      "sequence": "62, 58, 53, 47, ?",
+      "options": [
+        "41",
+        "42",
+        "38",
+        "40"
+      ],
+      "answer": 3,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 4, 5, 6; next subtract 7. The answer is 40.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD098",
+      "sequence": "66, 64, 61, 57, ?",
+      "options": [
+        "50",
+        "54",
+        "52",
+        "53"
+      ],
+      "answer": 2,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 2, 3, 4; next subtract 5. The answer is 52.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD099",
+      "sequence": "70, 67, 63, 58, ?",
+      "options": [
+        "50",
+        "53",
+        "54",
+        "52"
+      ],
+      "answer": 3,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 3, 4, 5; next subtract 6. The answer is 52.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "PD100",
+      "sequence": "74, 70, 65, 59, ?",
+      "options": [
+        "52",
+        "54",
+        "50",
+        "53"
+      ],
+      "answer": 0,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 4, 5, 6; next subtract 7. The answer is 52.",
+      "difficulty": "hard"
+    }
+  ],
+  "difficultyLevels": [
+    "easy",
+    "medium",
+    "hard"
+  ]
+}

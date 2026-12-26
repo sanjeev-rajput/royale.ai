@@ -1,0 +1,1663 @@
+{
+  "version": 1,
+  "game": "Brain Fusion",
+  "totalQuestions": 100,
+  "sourceCounts": {
+    "Pattern Detective": 25,
+    "Shape Sleuth": 25,
+    "Logic Detective": 25,
+    "Emoji Enigma": 25
+  },
+  "questions": [
+    {
+      "id": "BF-PATTERN-05",
+      "sequence": "8, 11, 14, 17, ?",
+      "options": [
+        "26",
+        "17",
+        "23",
+        "20"
+      ],
+      "answer": 3,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 3. Add 3 to 17 to get 20.",
+      "difficulty": "easy",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "8, 11, 14, 17, ?"
+    },
+    {
+      "id": "BF-SHAPE-03",
+      "difficulty": "easy",
+      "sequence": "○   ★   ◆   ○   ★",
+      "options": [
+        "▲",
+        "■",
+        "●",
+        "◆"
+      ],
+      "answer": 3,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "○   ★   ◆   ○   ★"
+    },
+    {
+      "id": "BF-SHAPE-23",
+      "difficulty": "easy",
+      "sequence": "▼   ◀   ▲   ▶",
+      "options": [
+        "▼",
+        "◀",
+        "▲",
+        "▶"
+      ],
+      "answer": 0,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 90° clockwise each step.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "▼   ◀   ▲   ▶"
+    },
+    {
+      "id": "BF-SHAPE-13",
+      "difficulty": "hard",
+      "sequence": "▶   ▽   ◀   △",
+      "options": [
+        "▼",
+        "▲",
+        "◀",
+        "▶"
+      ],
+      "answer": 3,
+      "rule": "Rotation and fill",
+      "explanation": "The triangle turns 90° clockwise; filled and outline styles alternate.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "▶   ▽   ◀   △"
+    },
+    {
+      "id": "BF-LOGIC-03",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Monday, Tuesday, April, Friday",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "April",
+        "Friday"
+      ],
+      "answer": 2,
+      "explanation": "April is a month; the others are weekdays.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-LOGIC-11",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Circle, Oval, Rectangle, Cylinder",
+      "options": [
+        "Circle",
+        "Oval",
+        "Rectangle",
+        "Cylinder"
+      ],
+      "answer": 3,
+      "explanation": "Cylinder is a 3D solid; the others are 2D shapes.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-EMOJI-23",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "What comes next?",
+      "context": "🐟 🐠 🐟 🐠 ?",
+      "options": [
+        "🐬",
+        "🐟",
+        "🦀",
+        "🐠"
+      ],
+      "answer": 1,
+      "explanation": "The two fish icons alternate; fish follows.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-SHAPE-08",
+      "difficulty": "hard",
+      "sequence": "▼   ◁   ▲   ▷",
+      "options": [
+        "▼",
+        "◀",
+        "▲",
+        "▶"
+      ],
+      "answer": 0,
+      "rule": "Rotation and fill",
+      "explanation": "The triangle turns 90° clockwise; filled and outline styles alternate.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "▼   ◁   ▲   ▷"
+    },
+    {
+      "id": "BF-PATTERN-10",
+      "sequence": "4, 9, 16, 25, ?",
+      "options": [
+        "36",
+        "37",
+        "40",
+        "34"
+      ],
+      "answer": 0,
+      "rule": "Square numbers",
+      "explanation": "The terms are consecutive squares plus 0: the next is 6² + 0 = 36.",
+      "difficulty": "medium",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "4, 9, 16, 25, ?"
+    },
+    {
+      "id": "BF-PATTERN-02",
+      "sequence": "58, 55, 51, 46, ?",
+      "options": [
+        "42",
+        "38",
+        "41",
+        "40"
+      ],
+      "answer": 3,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 3, 4, 5; next subtract 6. The answer is 40.",
+      "difficulty": "hard",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "58, 55, 51, 46, ?"
+    },
+    {
+      "id": "BF-PATTERN-21",
+      "sequence": "1, 2, 4, 8, ?",
+      "options": [
+        "18",
+        "8",
+        "17",
+        "16"
+      ],
+      "answer": 3,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 2. 8 × 2 = 16.",
+      "difficulty": "easy",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "1, 2, 4, 8, ?"
+    },
+    {
+      "id": "BF-LOGIC-08",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "All the lamps in a room are switched off. One lamp is then switched on. How many lamps are on if there were 5 lamps?",
+      "context": "Follow the statement literally.",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Only one lamp was switched on, so one lamp is on.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-LOGIC-07",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Book is to reading as fork is to…",
+      "context": "Choose the matching action.",
+      "options": [
+        "Writing",
+        "Eating",
+        "Cutting",
+        "Drawing"
+      ],
+      "answer": 1,
+      "explanation": "A book is used for reading; a fork is used for eating.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-LOGIC-05",
+      "difficulty": "hard",
+      "type": "odd",
+      "prompt": "Which one does not belong?",
+      "context": "Mercury, Venus, Earth, Pacific",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Pacific"
+      ],
+      "answer": 3,
+      "explanation": "Pacific is an ocean; the others are planets.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-LOGIC-12",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Puppy is to dog as kitten is to…",
+      "context": "Choose the correct adult animal.",
+      "options": [
+        "Tiger",
+        "Cat",
+        "Goat",
+        "Horse"
+      ],
+      "answer": 1,
+      "explanation": "A puppy is a young dog; a kitten is a young cat.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-SHAPE-19",
+      "difficulty": "medium",
+      "sequence": "✚   ★   ✚   ★   ✚",
+      "options": [
+        "■",
+        "●",
+        "★",
+        "▲"
+      ],
+      "answer": 2,
+      "rule": "Two-shape alternation",
+      "explanation": "The cross and star alternate.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "✚   ★   ✚   ★   ✚"
+    },
+    {
+      "id": "BF-LOGIC-20",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "A code uses ▲ for 1, ■ for 2 and ● for 3. What is ■ ● ▲?",
+      "context": "Decode the symbols.",
+      "options": [
+        "123",
+        "231",
+        "321",
+        "213"
+      ],
+      "answer": 1,
+      "explanation": "■ means 2, ● means 3 and ▲ means 1, so the code is 231.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-EMOJI-18",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Find the next icon.",
+      "context": "🍉 🍍 🍉 🍍 ?",
+      "options": [
+        "🍉",
+        "🍍",
+        "🍓",
+        "🍋"
+      ],
+      "answer": 0,
+      "explanation": "Watermelon and pineapple alternate.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-PATTERN-11",
+      "sequence": "30, 36, 44, 54, ?",
+      "options": [
+        "60",
+        "66",
+        "68",
+        "65"
+      ],
+      "answer": 1,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 2 each time. The next increase is 12, giving 66.",
+      "difficulty": "hard",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "30, 36, 44, 54, ?"
+    },
+    {
+      "id": "BF-EMOJI-08",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Find the odd one.",
+      "context": "🐶 🐱 🐰 🥕",
+      "options": [
+        "🐶",
+        "🐱",
+        "🐰",
+        "🥕"
+      ],
+      "answer": 3,
+      "explanation": "Carrot is a vegetable; the others are animals.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-EMOJI-15",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Which symbol completes the pattern?",
+      "context": "🌑 🌒 🌓 🌔 ?",
+      "options": [
+        "🌕",
+        "🌑",
+        "🌘",
+        "🌗"
+      ],
+      "answer": 0,
+      "explanation": "The Moon phases progress from new moon toward full moon.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-EMOJI-06",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which icon follows?",
+      "context": "🌧️ 💧 🌊 ?",
+      "options": [
+        "🌊",
+        "☀️",
+        "❄️",
+        "🌪️"
+      ],
+      "answer": 0,
+      "explanation": "Rain forms drops, which gather into flowing water; the wave represents more water.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-PATTERN-18",
+      "sequence": "66, 64, 61, 57, ?",
+      "options": [
+        "50",
+        "54",
+        "52",
+        "53"
+      ],
+      "answer": 2,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 2, 3, 4; next subtract 5. The answer is 52.",
+      "difficulty": "hard",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "66, 64, 61, 57, ?"
+    },
+    {
+      "id": "BF-EMOJI-17",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which icon fits?",
+      "context": "🪐 🌍 🌙 ?",
+      "options": [
+        "☄️",
+        "🍎",
+        "🚗",
+        "🎈"
+      ],
+      "answer": 0,
+      "explanation": "These are space objects; a comet belongs.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-LOGIC-21",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only renewable energy sources?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Solar, wind, hydropower",
+        "Coal, solar, petrol",
+        "Natural gas, wind, diesel",
+        "Petrol, coal, nuclear"
+      ],
+      "answer": 0,
+      "explanation": "Solar, wind and hydropower are renewable sources.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-SHAPE-22",
+      "difficulty": "medium",
+      "sequence": "▲   ▲ ▲   ▲ ▲ ▲   ▲ ▲ ▲ ▲",
+      "options": [
+        "▲ ▲ ▲ ▲ ▲",
+        "▲ ▲ ▲ ▲ ▲ ▲",
+        "▲ ▲ ▲",
+        "▲ ▲"
+      ],
+      "answer": 0,
+      "rule": "Growing group",
+      "explanation": "One more identical shape is added each time.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "▲   ▲ ▲   ▲ ▲ ▲   ▲ ▲ ▲ ▲"
+    },
+    {
+      "id": "BF-EMOJI-07",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which one completes the pattern?",
+      "context": "🔑 🔒 🔑 🔒 ?",
+      "options": [
+        "🔑",
+        "🔒",
+        "🗝️",
+        "🚪"
+      ],
+      "answer": 0,
+      "explanation": "Key and lock alternate.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-LOGIC-06",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "inch, centimetre, kilogram, metre",
+      "options": [
+        "Inch",
+        "Centimetre",
+        "Kilogram",
+        "Metre"
+      ],
+      "answer": 2,
+      "explanation": "Kilogram measures mass; the others measure length.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-EMOJI-13",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which emoji comes next?",
+      "context": "🟥 🟧 🟨 🟩 ?",
+      "options": [
+        "🟦",
+        "🟥",
+        "🟪",
+        "⬛"
+      ],
+      "answer": 0,
+      "explanation": "The colours move through the rainbow order; blue follows green.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-LOGIC-18",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "January, March, Monday, July",
+      "options": [
+        "January",
+        "March",
+        "Monday",
+        "July"
+      ],
+      "answer": 2,
+      "explanation": "Monday is a day of the week; the others are months.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-EMOJI-04",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which icon completes the sequence?",
+      "context": "⚪ ⚫ ⚫ ⚪ ⚫ ⚫ ?",
+      "options": [
+        "⚪",
+        "⚫",
+        "🔘",
+        "🟤"
+      ],
+      "answer": 0,
+      "explanation": "One white circle followed by two black circles repeats.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-SHAPE-21",
+      "difficulty": "hard",
+      "sequence": "★   ●   ☆   ○   ★   ●",
+      "options": [
+        "■",
+        "☆",
+        "●",
+        "▲"
+      ],
+      "answer": 1,
+      "rule": "Shape and fill cycle",
+      "explanation": "Star and circle alternate, and filled/outline styles alternate.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "★   ●   ☆   ○   ★   ●"
+    },
+    {
+      "id": "BF-SHAPE-11",
+      "difficulty": "hard",
+      "sequence": "▲   ●   ▶   ■   ▼   ●",
+      "options": [
+        "▲",
+        "◀",
+        "■",
+        "●"
+      ],
+      "answer": 1,
+      "rule": "Two interleaved patterns",
+      "explanation": "Odd positions rotate the triangle clockwise; even positions alternate circle and square.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "▲   ●   ▶   ■   ▼   ●"
+    },
+    {
+      "id": "BF-EMOJI-12",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Find the next icon.",
+      "context": "🧊 💧 ☁️ ?",
+      "options": [
+        "🌧️",
+        "🔥",
+        "🌞",
+        "🌈"
+      ],
+      "answer": 0,
+      "explanation": "Ice melts to water, evaporates into cloud, then can fall as rain.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-SHAPE-10",
+      "difficulty": "medium",
+      "sequence": "●   ◆   ●   ◆   ●",
+      "options": [
+        "◆",
+        "■",
+        "▲",
+        "●"
+      ],
+      "answer": 0,
+      "rule": "Two-shape alternation",
+      "explanation": "The circle and diamond alternate.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "●   ◆   ●   ◆   ●"
+    },
+    {
+      "id": "BF-PATTERN-01",
+      "sequence": "2, 9, 28, 65, ?",
+      "options": [
+        "123",
+        "127",
+        "134",
+        "126"
+      ],
+      "answer": 3,
+      "rule": "Cube numbers",
+      "explanation": "The terms are consecutive cubes plus 1: the next is 5³ + 1 = 126.",
+      "difficulty": "medium",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "2, 9, 28, 65, ?"
+    },
+    {
+      "id": "BF-EMOJI-22",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Complete the sequence.",
+      "context": "🌸 🌼 🌻 🌸 🌼 ?",
+      "options": [
+        "🌻",
+        "🌷",
+        "🌸",
+        "🌼"
+      ],
+      "answer": 0,
+      "explanation": "The three flowers repeat in order.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-PATTERN-24",
+      "sequence": "1, 3, 9, 27, ?",
+      "options": [
+        "27",
+        "82",
+        "84",
+        "81"
+      ],
+      "answer": 3,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 3. 27 × 3 = 81.",
+      "difficulty": "easy",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "1, 3, 9, 27, ?"
+    },
+    {
+      "id": "BF-SHAPE-01",
+      "difficulty": "hard",
+      "sequence": "◀   ▲   ▶   ▼   ▶",
+      "options": [
+        "◀",
+        "▼",
+        "■",
+        "▲"
+      ],
+      "answer": 3,
+      "rule": "Back-and-forth rotation",
+      "explanation": "The direction rotates clockwise, then reverses and repeats the turn pattern.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "◀   ▲   ▶   ▼   ▶"
+    },
+    {
+      "id": "BF-PATTERN-03",
+      "sequence": "16, 21, 26, 31, ?",
+      "options": [
+        "41",
+        "36",
+        "46",
+        "31"
+      ],
+      "answer": 1,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 5. Add 5 to 31 to get 36.",
+      "difficulty": "easy",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "16, 21, 26, 31, ?"
+    },
+    {
+      "id": "BF-LOGIC-17",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Whale, Dolphin, Shark, Seal",
+      "options": [
+        "Whale",
+        "Dolphin",
+        "Shark",
+        "Seal"
+      ],
+      "answer": 2,
+      "explanation": "Shark is a fish; the others are mammals.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-PATTERN-06",
+      "sequence": "5, 20, 80, 320, ?",
+      "options": [
+        "1284",
+        "1280",
+        "320",
+        "1285"
+      ],
+      "answer": 1,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 4. 320 × 4 = 1280.",
+      "difficulty": "easy",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "5, 20, 80, 320, ?"
+    },
+    {
+      "id": "BF-EMOJI-20",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Pick the odd one out.",
+      "context": "✈️ 🚁 🚀 🥄",
+      "options": [
+        "✈️",
+        "🚁",
+        "🚀",
+        "🥄"
+      ],
+      "answer": 3,
+      "explanation": "A spoon is not a vehicle.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-PATTERN-19",
+      "sequence": "2, 4, 8, 16, ?",
+      "options": [
+        "33",
+        "16",
+        "34",
+        "32"
+      ],
+      "answer": 3,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 2. 16 × 2 = 32.",
+      "difficulty": "easy",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "2, 4, 8, 16, ?"
+    },
+    {
+      "id": "BF-EMOJI-09",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "What comes next?",
+      "context": "🍋 🍋 🍓 🍋 🍋 ?",
+      "options": [
+        "🍓",
+        "🍋",
+        "🍇",
+        "🍒"
+      ],
+      "answer": 0,
+      "explanation": "Two lemons are followed by one strawberry; repeat.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-EMOJI-10",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which one is not furniture?",
+      "context": "🛏️ 🛋️ 🪑 🍉",
+      "options": [
+        "🛏️",
+        "🛋️",
+        "🪑",
+        "🍉"
+      ],
+      "answer": 3,
+      "explanation": "Watermelon is food, not furniture.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-LOGIC-13",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only even numbers?",
+      "context": "Choose the correct group.",
+      "options": [
+        "2, 6, 10",
+        "3, 6, 8",
+        "4, 7, 12",
+        "1, 8, 14"
+      ],
+      "answer": 0,
+      "explanation": "2, 6 and 10 are all divisible by 2.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-EMOJI-16",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Complete the direction pattern.",
+      "context": "↗️ ↘️ ↙️ ?",
+      "options": [
+        "↖️",
+        "↗️",
+        "⬆️",
+        "➡️"
+      ],
+      "answer": 0,
+      "explanation": "The arrow rotates around the four diagonal directions.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-PATTERN-07",
+      "sequence": "70, 67, 63, 58, ?",
+      "options": [
+        "50",
+        "53",
+        "54",
+        "52"
+      ],
+      "answer": 3,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 3, 4, 5; next subtract 6. The answer is 52.",
+      "difficulty": "hard",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "70, 67, 63, 58, ?"
+    },
+    {
+      "id": "BF-EMOJI-01",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Complete the set.",
+      "context": "🧤 🧣 🧥 ?",
+      "options": [
+        "🩳",
+        "🧦",
+        "🥄",
+        "🕶️"
+      ],
+      "answer": 1,
+      "explanation": "Gloves, scarf and coat are cold-weather clothing; socks fit the group.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-PATTERN-23",
+      "sequence": "24, 30, 37, 45, ?",
+      "options": [
+        "56",
+        "51",
+        "53",
+        "54"
+      ],
+      "answer": 3,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 1 each time. The next increase is 9, giving 54.",
+      "difficulty": "hard",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "24, 30, 37, 45, ?"
+    },
+    {
+      "id": "BF-SHAPE-09",
+      "difficulty": "easy",
+      "sequence": "◆   ○   ★   ◆   ○",
+      "options": [
+        "★",
+        "●",
+        "■",
+        "▲"
+      ],
+      "answer": 0,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "◆   ○   ★   ◆   ○"
+    },
+    {
+      "id": "BF-SHAPE-05",
+      "difficulty": "medium",
+      "sequence": "■   ▲   ■   ▲   ■",
+      "options": [
+        "■",
+        "●",
+        "◆",
+        "▲"
+      ],
+      "answer": 3,
+      "rule": "Two-shape alternation",
+      "explanation": "The square and triangle alternate.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "■   ▲   ■   ▲   ■"
+    },
+    {
+      "id": "BF-SHAPE-16",
+      "difficulty": "medium",
+      "sequence": "★   ★ ★   ★ ★ ★   ★ ★ ★ ★",
+      "options": [
+        "★ ★ ★ ★ ★ ★",
+        "★ ★ ★",
+        "★ ★ ★ ★ ★",
+        "★ ★"
+      ],
+      "answer": 2,
+      "rule": "Growing group",
+      "explanation": "One more identical shape is added each time.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "★   ★ ★   ★ ★ ★   ★ ★ ★ ★"
+    },
+    {
+      "id": "BF-SHAPE-12",
+      "difficulty": "easy",
+      "sequence": "●   ✚   ⬟   ●   ✚",
+      "options": [
+        "●",
+        "▲",
+        "■",
+        "⬟"
+      ],
+      "answer": 3,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "●   ✚   ⬟   ●   ✚"
+    },
+    {
+      "id": "BF-EMOJI-25",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Which emoji does not fit?",
+      "context": "🎸 🎹 🥁 🍽️",
+      "options": [
+        "🎸",
+        "🎹",
+        "🥁",
+        "🍽️"
+      ],
+      "answer": 3,
+      "explanation": "A plate is not a musical instrument.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-PATTERN-14",
+      "sequence": "2, 4, 6, 8, ?",
+      "options": [
+        "14",
+        "8",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 2. Add 2 to 8 to get 10.",
+      "difficulty": "easy",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "2, 4, 6, 8, ?"
+    },
+    {
+      "id": "BF-SHAPE-02",
+      "difficulty": "medium",
+      "sequence": "●   ● ●   ● ● ●   ● ● ● ●",
+      "options": [
+        "● ● ●",
+        "● ● ● ● ● ●",
+        "● ● ● ● ●",
+        "● ●"
+      ],
+      "answer": 2,
+      "rule": "Growing group",
+      "explanation": "One more identical shape is added each time.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "●   ● ●   ● ● ●   ● ● ● ●"
+    },
+    {
+      "id": "BF-LOGIC-16",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Violin, Flute, Drum, Guitar",
+      "options": [
+        "Violin",
+        "Flute",
+        "Drum",
+        "Guitar"
+      ],
+      "answer": 1,
+      "explanation": "Flute is a wind instrument; the others are commonly string or percussion instruments? Actually drum is percussion; violin/guitar string. Flute is the only wind instrument.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-LOGIC-01",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only materials that are usually good electrical conductors?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Copper, aluminium, silver",
+        "Rubber, copper, glass",
+        "Wood, plastic, silver",
+        "Glass, rubber, paper"
+      ],
+      "answer": 0,
+      "explanation": "Copper, aluminium and silver are metals and good conductors.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-EMOJI-11",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Complete the sequence.",
+      "context": "🌧️ 🌧️ ☀️ 🌧️ 🌧️ ?",
+      "options": [
+        "☁️",
+        "🌧️",
+        "☀️",
+        "🌈"
+      ],
+      "answer": 2,
+      "explanation": "Two rainy-cloud icons are followed by sun.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-SHAPE-25",
+      "difficulty": "easy",
+      "sequence": "▲   ◆   ▲   ◆   ▲",
+      "options": [
+        "◆",
+        "●",
+        "★",
+        "▲"
+      ],
+      "answer": 0,
+      "rule": "Alternating shapes",
+      "explanation": "The two shapes alternate: first, second, first, second.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "▲   ◆   ▲   ◆   ▲"
+    },
+    {
+      "id": "BF-LOGIC-23",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Kilometre, Metre, Litre, Centimetre",
+      "options": [
+        "Kilometre",
+        "Metre",
+        "Litre",
+        "Centimetre"
+      ],
+      "answer": 2,
+      "explanation": "Litre measures volume; the others measure length.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-SHAPE-04",
+      "difficulty": "medium",
+      "sequence": "■   ■ ■   ■ ■ ■   ■ ■ ■ ■",
+      "options": [
+        "■ ■",
+        "■ ■ ■ ■ ■ ■",
+        "■ ■ ■ ■ ■",
+        "■ ■ ■"
+      ],
+      "answer": 2,
+      "rule": "Growing group",
+      "explanation": "One more identical shape is added each time.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "■   ■ ■   ■ ■ ■   ■ ■ ■ ■"
+    },
+    {
+      "id": "BF-LOGIC-04",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only mammals?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Whale, bat, elephant",
+        "Shark, whale, dog",
+        "Frog, cat, cow",
+        "Eagle, bat, dolphin"
+      ],
+      "answer": 0,
+      "explanation": "Whales, bats and elephants are mammals.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-SHAPE-20",
+      "difficulty": "hard",
+      "sequence": "●   ▲   ○   △   ●   ▲",
+      "options": [
+        "○",
+        "■",
+        "▲",
+        "●"
+      ],
+      "answer": 0,
+      "rule": "Shape and fill cycle",
+      "explanation": "The circle/triangle pair repeats, with filled shapes in the first pair and outlines in the second.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "●   ▲   ○   △   ●   ▲"
+    },
+    {
+      "id": "BF-LOGIC-25",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only punctuation marks?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Comma, full stop, question mark",
+        "Comma, bracket, triangle",
+        "Colon, number, semicolon",
+        "Apostrophe, fraction, dash"
+      ],
+      "answer": 0,
+      "explanation": "Comma, full stop and question mark are punctuation marks.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-SHAPE-24",
+      "difficulty": "easy",
+      "sequence": "▶   ◀   ▶   ◀",
+      "options": [
+        "▲",
+        "◀",
+        "▼",
+        "▶"
+      ],
+      "answer": 3,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 180° clockwise each step.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "▶   ◀   ▶   ◀"
+    },
+    {
+      "id": "BF-LOGIC-10",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "A key is either in the drawer or on the table. It is not in the drawer. Where is it?",
+      "context": "Use the two possible locations.",
+      "options": [
+        "In the drawer",
+        "On the table",
+        "In a bag",
+        "Cannot be determined"
+      ],
+      "answer": 1,
+      "explanation": "If it is in one of the two places and not in the drawer, it must be on the table.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-SHAPE-07",
+      "difficulty": "easy",
+      "sequence": "▲   ▶   ▼   ◀",
+      "options": [
+        "◀",
+        "▶",
+        "▲",
+        "▼"
+      ],
+      "answer": 2,
+      "rule": "Rotation",
+      "explanation": "The triangle turns 90° clockwise each step.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "▲   ▶   ▼   ◀"
+    },
+    {
+      "id": "BF-PATTERN-04",
+      "sequence": "4, 16, 64, 256, ?",
+      "options": [
+        "1024",
+        "256",
+        "1028",
+        "1025"
+      ],
+      "answer": 0,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 4. 256 × 4 = 1024.",
+      "difficulty": "easy",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "4, 16, 64, 256, ?"
+    },
+    {
+      "id": "BF-LOGIC-19",
+      "difficulty": "medium",
+      "type": "classify",
+      "prompt": "Which group contains only Indian classical dance forms?",
+      "context": "Choose the correct group.",
+      "options": [
+        "Bharatanatyam, Kathak, Odissi",
+        "Bhangra, Salsa, Kathak",
+        "Odissi, Ballet, Garba",
+        "Kathak, Hip-hop, Kuchipudi"
+      ],
+      "answer": 0,
+      "explanation": "Bharatanatyam, Kathak and Odissi are Indian classical dance forms.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-PATTERN-25",
+      "sequence": "74, 70, 65, 59, ?",
+      "options": [
+        "52",
+        "54",
+        "50",
+        "53"
+      ],
+      "answer": 0,
+      "rule": "Increasing subtraction",
+      "explanation": "Subtract consecutive amounts: 4, 5, 6; next subtract 7. The answer is 52.",
+      "difficulty": "hard",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "74, 70, 65, 59, ?"
+    },
+    {
+      "id": "BF-EMOJI-19",
+      "difficulty": "easy",
+      "type": "visual-pattern",
+      "prompt": "Which emoji completes the pattern?",
+      "context": "🔴 🔵 🔴 🔵 🔴 ?",
+      "options": [
+        "🔵",
+        "🔴",
+        "🟢",
+        "🟡"
+      ],
+      "answer": 1,
+      "explanation": "Red and blue alternate; blue follows the last red.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-SHAPE-17",
+      "difficulty": "medium",
+      "sequence": "■   ⬟   ⬢   ●",
+      "options": [
+        "■",
+        "⬟",
+        "▲",
+        "●"
+      ],
+      "answer": 2,
+      "rule": "Increasing sides",
+      "explanation": "The number of sides increases by one each step (circle is the starting visual cue).",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "■   ⬟   ⬢   ●"
+    },
+    {
+      "id": "BF-EMOJI-02",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which icon completes the sequence?",
+      "context": "🐛 🦋 🦋 ?",
+      "options": [
+        "🦋",
+        "🐛",
+        "🥚",
+        "🐌"
+      ],
+      "answer": 0,
+      "explanation": "The caterpillar transforms into a butterfly; the adult butterfly remains.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-EMOJI-03",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which symbol is missing?",
+      "context": "⬜ 🔺 ⬜ 🔺 ?",
+      "options": [
+        "⬜",
+        "🔺",
+        "🔵",
+        "🔶"
+      ],
+      "answer": 0,
+      "explanation": "White square and red triangle alternate.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-SHAPE-18",
+      "difficulty": "medium",
+      "sequence": "●   ▲   ■   ⬟",
+      "options": [
+        "⬢",
+        "■",
+        "●",
+        "▲"
+      ],
+      "answer": 0,
+      "rule": "Increasing sides",
+      "explanation": "The number of sides increases by one each step (circle is the starting visual cue).",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "●   ▲   ■   ⬟"
+    },
+    {
+      "id": "BF-PATTERN-08",
+      "sequence": "30, 33, 39, 48, ?",
+      "options": [
+        "62",
+        "60",
+        "59",
+        "51"
+      ],
+      "answer": 1,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 3 each time. The next increase is 12, giving 60.",
+      "difficulty": "hard",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "30, 33, 39, 48, ?"
+    },
+    {
+      "id": "BF-LOGIC-24",
+      "difficulty": "medium",
+      "type": "relation",
+      "prompt": "Seed is to plant as egg is to…",
+      "context": "Choose what it can develop into.",
+      "options": [
+        "Stone",
+        "Bird",
+        "Cloud",
+        "River"
+      ],
+      "answer": 1,
+      "explanation": "A seed can grow into a plant; an egg can develop into a bird.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-PATTERN-16",
+      "sequence": "3, 6, 9, 15, ?",
+      "options": [
+        "24",
+        "30",
+        "25",
+        "23"
+      ],
+      "answer": 0,
+      "rule": "Add the previous two terms",
+      "explanation": "Each term is the sum of the two before it. 9 + 15 = 24.",
+      "difficulty": "medium",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "3, 6, 9, 15, ?"
+    },
+    {
+      "id": "BF-LOGIC-09",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "Four friends stand in a line. Neha is ahead of Omar. Omar is ahead of Pia. Who is ahead of Pia?",
+      "context": "Use the order clues.",
+      "options": [
+        "Only Neha",
+        "Only Omar",
+        "Neha and Omar",
+        "Cannot be determined"
+      ],
+      "answer": 2,
+      "explanation": "Neha is ahead of Omar, and Omar is ahead of Pia; both are ahead of Pia.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-SHAPE-06",
+      "difficulty": "hard",
+      "sequence": "■   ◆   □   ◇   ■   ◆",
+      "options": [
+        "□",
+        "●",
+        "▲",
+        "■"
+      ],
+      "answer": 0,
+      "rule": "Shape and fill cycle",
+      "explanation": "Square and diamond alternate; each appears filled, then outlined.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "■   ◆   □   ◇   ■   ◆"
+    },
+    {
+      "id": "BF-LOGIC-22",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Copper, Iron, Silver, Plastic",
+      "options": [
+        "Copper",
+        "Iron",
+        "Silver",
+        "Plastic"
+      ],
+      "answer": 3,
+      "explanation": "Plastic is not a metal.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-PATTERN-09",
+      "sequence": "13, 26, 39, 52, ?",
+      "options": [
+        "65",
+        "91",
+        "78",
+        "52"
+      ],
+      "answer": 0,
+      "rule": "Constant addition",
+      "explanation": "Each term increases by 13. Add 13 to 52 to get 65.",
+      "difficulty": "easy",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "13, 26, 39, 52, ?"
+    },
+    {
+      "id": "BF-LOGIC-15",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which item does not belong?",
+      "context": "Earth, Mars, Venus, Moon",
+      "options": [
+        "Earth",
+        "Mars",
+        "Venus",
+        "Moon"
+      ],
+      "answer": 3,
+      "explanation": "The Moon is a natural satellite; the others are planets.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-EMOJI-24",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Choose the next emoji.",
+      "context": "🌑 🌕 🌑 🌕 ?",
+      "options": [
+        "🌑",
+        "🌕",
+        "🌒",
+        "🌓"
+      ],
+      "answer": 0,
+      "explanation": "New moon and full moon alternate.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-PATTERN-17",
+      "sequence": "1, 8, 27, 64, ?",
+      "options": [
+        "122",
+        "133",
+        "126",
+        "125"
+      ],
+      "answer": 3,
+      "rule": "Cube numbers",
+      "explanation": "The terms are consecutive cubes plus 0: the next is 5³ + 0 = 125.",
+      "difficulty": "medium",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "1, 8, 27, 64, ?"
+    },
+    {
+      "id": "BF-EMOJI-14",
+      "difficulty": "medium",
+      "type": "visual-classification",
+      "prompt": "Choose the matching icon.",
+      "context": "🎻 🎺 🥁 ?",
+      "options": [
+        "🎹",
+        "⚽",
+        "🧤",
+        "📚"
+      ],
+      "answer": 0,
+      "explanation": "The other icons are musical instruments; piano belongs.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-PATTERN-15",
+      "sequence": "9, 28, 65, 126, ?",
+      "options": [
+        "225",
+        "217",
+        "214",
+        "218"
+      ],
+      "answer": 1,
+      "rule": "Cube numbers",
+      "explanation": "The terms are consecutive cubes plus 1: the next is 6³ + 1 = 217.",
+      "difficulty": "medium",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "9, 28, 65, 126, ?"
+    },
+    {
+      "id": "BF-PATTERN-12",
+      "sequence": "3, 9, 27, 81, ?",
+      "options": [
+        "246",
+        "243",
+        "244",
+        "81"
+      ],
+      "answer": 1,
+      "rule": "Constant multiplication",
+      "explanation": "Each term is multiplied by 3. 81 × 3 = 243.",
+      "difficulty": "easy",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "3, 9, 27, 81, ?"
+    },
+    {
+      "id": "BF-PATTERN-20",
+      "sequence": "33, 35, 40, 48, ?",
+      "options": [
+        "61",
+        "50",
+        "59",
+        "58"
+      ],
+      "answer": 2,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 3 each time. The next increase is 11, giving 59.",
+      "difficulty": "hard",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "33, 35, 40, 48, ?"
+    },
+    {
+      "id": "BF-PATTERN-22",
+      "sequence": "18, 22, 28, 36, ?",
+      "options": [
+        "40",
+        "45",
+        "46",
+        "48"
+      ],
+      "answer": 2,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 2 each time. The next increase is 10, giving 46.",
+      "difficulty": "hard",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "18, 22, 28, 36, ?"
+    },
+    {
+      "id": "BF-LOGIC-02",
+      "difficulty": "easy",
+      "type": "odd",
+      "prompt": "Which one is different?",
+      "context": "Hexagon, Octagon, Pentagon, Sphere",
+      "options": [
+        "Hexagon",
+        "Octagon",
+        "Pentagon",
+        "Sphere"
+      ],
+      "answer": 3,
+      "explanation": "Sphere is not a polygon.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-PATTERN-13",
+      "sequence": "27, 29, 33, 39, ?",
+      "options": [
+        "41",
+        "47",
+        "49",
+        "46"
+      ],
+      "answer": 1,
+      "rule": "Increasing differences",
+      "explanation": "The amount added grows by 2 each time. The next increase is 8, giving 47.",
+      "difficulty": "hard",
+      "category": "Pattern Detective",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "27, 29, 33, 39, ?"
+    },
+    {
+      "id": "BF-EMOJI-21",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Which emoji completes the pair pattern?",
+      "context": "🌙 ⭐ ☁️ 🌙 ⭐ ?",
+      "options": [
+        "☁️",
+        "🌙",
+        "⭐",
+        "🌧️"
+      ],
+      "answer": 0,
+      "explanation": "The group moon, star, cloud repeats.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-LOGIC-14",
+      "difficulty": "hard",
+      "type": "deduce",
+      "prompt": "There are three sealed bags labelled Apples, Oranges and Mixed. Every label is wrong. You pick one fruit from the bag labelled Mixed and it is an apple. What is in that bag?",
+      "context": "Use the fact that every label is incorrect.",
+      "options": [
+        "Only apples",
+        "Only oranges",
+        "Mixed fruit",
+        "Cannot be determined"
+      ],
+      "answer": 0,
+      "explanation": "The bag labelled Mixed cannot be mixed. Since the fruit drawn is an apple, that bag contains only apples.",
+      "category": "Logic Detective"
+    },
+    {
+      "id": "BF-EMOJI-05",
+      "difficulty": "hard",
+      "type": "visual-pattern",
+      "prompt": "Find the next emoji.",
+      "context": "🐝 🌼 🐝 🌼 ?",
+      "options": [
+        "🐝",
+        "🌼",
+        "🦋",
+        "🌻"
+      ],
+      "answer": 0,
+      "explanation": "Bee and flower alternate.",
+      "category": "Emoji Enigma"
+    },
+    {
+      "id": "BF-SHAPE-14",
+      "difficulty": "easy",
+      "sequence": "■   ●   ▲   ■   ●",
+      "options": [
+        "●",
+        "◆",
+        "■",
+        "▲"
+      ],
+      "answer": 3,
+      "rule": "Repeating cycle",
+      "explanation": "The same three-shape order repeats.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "■   ●   ▲   ■   ●"
+    },
+    {
+      "id": "BF-SHAPE-15",
+      "difficulty": "hard",
+      "sequence": "◀   □   ▲   ○   ▶   □",
+      "options": [
+        "●",
+        "▲",
+        "■",
+        "▼"
+      ],
+      "answer": 3,
+      "rule": "Two interleaved patterns",
+      "explanation": "Odd positions rotate the triangle clockwise; even positions alternate square and circle.",
+      "category": "Shape Sleuth",
+      "prompt": "Complete the pattern. What comes next?",
+      "context": "◀   □   ▲   ○   ▶   □"
+    }
+  ]
+}
